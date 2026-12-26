@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="ru" data-lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>План агентства для инвестора</title>
+<meta name="claude:search" content="Investor plan for a small web and app development agency in Russia. One chart sets 18 months of work, team costs, client payments and the bank balance on a single timeline, like a Gantt chart with money on it. Below it: payment checks, launch weeks, how clients are won, the deal, risks and sources. Switches between English and Russian. Also a business plan, pitch page or startup budget.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400..700&display=swap">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#10131a;--mut:#555b67;--line:#e1e3e7;--soft:#c9cdd4;--blue:#0f5a9c;--red:#c1121f;--fb:#0b4f8a;--fr:#b8101c;--on:#fff;--gray:#8d95a3;--g2:#6a7280;--g3:#b9bfc9}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0f1217;--ink:#e9ebef;--mut:#a6adb9;--line:#2a303a;--soft:#454d5a;--blue:#4f9be0;--red:#ef5a63;--fb:#0c3a64;--fr:#7d121b;--on:#0f1217;--gray:#7b8494;--g2:#8a93a3;--g3:#4d5563}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0f1217;--ink:#e9ebef;--mut:#a6adb9;--line:#2a303a;--soft:#454d5a;--blue:#4f9be0;--red:#ef5a63;--fb:#0c3a64;--fr:#7d121b;--on:#0f1217;--gray:#7b8494;--g2:#8a93a3;--g3:#4d5563}
+:root[data-lang=en] [lang=ru],:root[data-lang=ru] [lang=en]{display:none}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Literata,Georgia,"Times New Roman",serif;font-optical-sizing:auto;font-variant-numeric:lining-nums;overflow-x:clip}
+.band{padding-block:clamp(32px,4.6vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.w{max-width:1240px;margin:auto}
+h1,h2,h3,p,dl,dd,ul,figure{margin:0}
+h1{font-weight:600;font-size:clamp(32px,4.1vw,50px);line-height:1.06;letter-spacing:-.012em;text-wrap:balance}
+h2{font-weight:600;font-size:clamp(26px,3vw,38px);line-height:1.1;letter-spacing:-.01em;text-wrap:balance;max-width:26em}
+h3{font-weight:600;font-size:20px;line-height:1.25}
+p{max-width:68ch;text-wrap:pretty}h2+p,h2+[lang=ru]+p,h2~p{margin-top:12px}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
+a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+small,.s{font-size:14px;line-height:1.45;color:var(--mut)}
+.scroll{overflow-x:auto}.scroll a{flex:none}
+.blue{background:var(--fb);color:#fff}.red{background:var(--fr);color:#fff}
+.rule{border-top:1px solid var(--line)}
+
+/* top */
+.top{padding-block:14px 0}
+.first{display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:15px}
+.sw{display:flex;flex:none}
+.sw button{font:inherit;color:inherit;background:none;border:0;min-height:44px;padding:0 10px;cursor:pointer;opacity:.78}
+.sw button[aria-pressed=true]{opacity:1;font-weight:600;text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+.top h1{padding-top:clamp(8px,1.4vw,18px);max-width:24em}
+.ask{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(20px,4vw,60px);padding-block:18px 26px}
+.ask p{font-size:16.5px}
+.ask dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,30px);align-content:start}
+.ask dl>div{border-top:1px solid #ffffff80;padding-top:9px}
+.ask dt{font-weight:600;font-size:clamp(21px,1.85vw,26px);line-height:1.1;margin-bottom:5px}
+.ask dd{font-size:15px;line-height:1.4}
+nav{display:flex;border-top:1px solid #ffffff59;font-size:15px;scrollbar-width:none}
+nav a{padding:10px 22px 10px 0;min-height:44px;text-decoration:none;white-space:nowrap}nav a:hover{text-decoration:underline}
+
+/* timeline and money */
+#timeline{padding-top:clamp(24px,2.6vw,36px)}
+.tw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:8px clamp(20px,4vw,60px);align-items:end}.tw p{margin:0;font-size:16px;line-height:1.45}
+.fig{container-type:inline-size;margin-top:18px}
+.g{--lab:390px;--up:0px;position:relative}
+.grid,.hl{position:absolute;left:var(--lab);right:0;top:46px;bottom:0;pointer-events:none}
+.grid{background:repeating-linear-gradient(90deg,var(--line) 0 1px,#0000 1px calc(100%/18));border-right:1px solid var(--line)}
+.hl i{position:absolute;top:0;bottom:0;width:calc(100%/18);background:var(--ink);opacity:.09;display:none}
+.ck{position:absolute;top:92px;bottom:0;width:0;border-left:1.5px dashed var(--red);pointer-events:none}
+.r{display:grid;grid-template-columns:var(--lab) minmax(0,1fr);align-items:center;min-height:31px;position:relative}
+.l{display:flex;justify-content:space-between;align-items:baseline;gap:4px 14px;padding-right:22px;font-size:15.5px;line-height:1.25}
+.l b{font-weight:600}.l>span{color:var(--mut);font-size:14px;white-space:nowrap}
+.t{position:relative}.t svg{display:block;width:100%;overflow:visible}
+.ax{position:sticky;top:0;z-index:5;background:var(--bg);height:46px;align-items:end}
+.ax .t,.n{display:grid;grid-template-columns:repeat(18,minmax(0,1fr));text-align:center;font-size:13px;line-height:1.3;font-variant-numeric:lining-nums tabular-nums}
+.ax i{font-style:normal;color:var(--mut);padding-bottom:5px;position:relative}
+.ax i b{position:absolute;left:0;bottom:23px;font-size:14px;color:var(--ink);font-weight:600;padding-left:5px}
+.ax .c1{display:none}
+.my .t{height:36px}.chk .t{height:26px}.chip{position:absolute;top:50%;translate:0 -50%;background:var(--red);color:var(--on);font-weight:600;font-size:15px;line-height:1;padding:6px 8px;border-radius:0 4px 4px 0;white-space:nowrap}
+.chip.back{background:var(--bg);color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--red);border-radius:4px;right:0}
+.dia{position:absolute;top:50%;width:12px;height:12px;margin:-6px 0 0 -5px;background:var(--red);rotate:45deg}
+.dt{position:absolute;top:50%;translate:0 -50%;font-size:14px;line-height:1;white-space:nowrap;background:var(--bg);padding:2px 0}
+.sum{border-top:1px solid var(--ink);margin-top:4px;min-height:34px}
+.n i{font-style:normal;white-space:nowrap}.n .lo{font-weight:700}
+.pan{align-items:start;padding-top:14px}.pan .l{display:block}.pan .l span{white-space:normal;display:block;margin-top:4px;line-height:1.4}
+.bar{position:absolute;bottom:0;width:min(24px,calc(100%/18 - 2px));margin-left:calc((100%/18 - min(24px,100%/18 - 2px))/2);border-radius:3px 3px 0 0}
+.base{border-bottom:1px solid var(--ink)}
+.tk{position:absolute;height:2px;width:calc(100%/18);background:var(--ink)}
+.key{display:inline-block!important;width:22px;height:2px;background:var(--ink);vertical-align:middle;margin:0 6px 2px 0!important}
+.an{position:absolute;top:0;font-size:14px;line-height:1.3;background:var(--bg)}
+.ld{position:absolute;top:2px;border-left:1px solid var(--ink)}
+.tip{position:absolute;z-index:6;width:232px;background:var(--ink);color:var(--bg);font-size:14px;line-height:1.4;padding:10px 12px;border-radius:6px;pointer-events:none;display:none}
+.tip b{display:block;font-weight:600;margin-bottom:4px}.tip div{display:flex;justify-content:space-between;gap:10px}.tip div b{margin:0;white-space:nowrap;font-variant-numeric:tabular-nums}
+@container (max-width:1090px){.g{--lab:256px}.l{display:block;padding-right:14px}.l>span{display:block}.r{min-height:45px}.ax{min-height:0}.my{min-height:76px}.my .t{height:70px}.my .chip{top:18px}.my .chip.lo2{top:52px}.ck{top:122px}.sum{min-height:34px}.sum .l>span{display:inline;margin-left:8px}
+ .ax .c3{display:none}.ax .c1{display:inline}}
+@container (max-width:600px){.g{--lab:0px;--up:34px}.r{grid-template-columns:minmax(0,1fr);padding-top:9px;min-height:0}.l{display:flex;padding:0 0 5px;z-index:2;flex-wrap:wrap}.l>*{background:var(--bg)}.pan .l>*{background:var(--bg)}
+ .ax{padding-top:0;height:44px}.ax .l{display:none}.n i:nth-child(even){visibility:hidden}.ck{top:140px}.sum{padding-top:7px}.sum .l>span{margin-left:0}.nl .l{display:none}.nl{padding-top:3px}.my{min-height:0}.chk .t{height:24px}}
+
+/* payments */
+.pay{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,44px);margin-top:26px}
+.pay>div{border-top:1px solid #ffffff80;padding-top:12px}
+.pay b{display:block;font-weight:600;font-size:clamp(32px,3.6vw,46px);line-height:1.1;margin-block:2px 8px}
+.pay p{margin:0}
+.red .end{margin-top:26px;font-size:19px;line-height:1.45;max-width:62ch}
+
+/* launch weeks */
+.wk{--lab:minmax(0,1.05fr);margin-top:22px;container-type:inline-size}
+.wk .q{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:18px;align-items:center;min-height:36px;border-top:1px solid var(--line);font-size:16px;line-height:1.3;padding-block:5px}
+.wk .q span.who{color:var(--mut);font-size:14px;white-space:nowrap}
+.wk .x{position:relative;height:16px}
+.wk .x i{position:absolute;top:0;bottom:0;background:var(--ink);border-radius:3px}.wk .x i.h{background:var(--gray)}
+.wk .hd{border:0;color:var(--mut);font-size:13px;min-height:0}.wk .hd .x{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));height:auto}
+.wk .x .dia{background:var(--red)}
+.lg{display:flex;flex-wrap:wrap;gap:4px 22px;font-size:14px;margin-top:12px}.lg i{display:inline-block;width:14px;height:12px;border-radius:3px;margin-right:7px;vertical-align:-1px}
+@container (max-width:640px){.wk .q{grid-template-columns:minmax(0,1fr);gap:5px;padding-block:9px}.wk .hd{position:sticky;top:0;background:var(--bg);z-index:2}}
+
+/* clients */
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,64px);margin-top:26px}
+.two p{margin-top:8px}
+.st{margin-top:26px}.st .o{margin-top:16px}.st .o>div:first-child{display:flex;flex-wrap:wrap;gap:0 12px;font-size:16px;margin-bottom:6px}
+.sg{display:flex;gap:2px;height:34px}.sg i{font-style:normal;font-size:14px;font-weight:600;line-height:34px;padding-left:8px;white-space:nowrap;border-radius:4px}
+.g1{background:var(--ink);color:var(--bg)}.g2{background:var(--g2);color:var(--on)}.g3{background:var(--g3);color:var(--ink)}.gb{background:var(--blue);color:var(--on)}
+.sell{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2.4vw,32px);margin-top:16px;padding:0;list-style:none}
+.sell li{border-top:1px solid var(--ink);padding-top:10px;line-height:1.35}.sell b{display:block;font-weight:600;font-size:21px;margin-top:6px}
+
+/* how long the money lasts, risks */
+.ru{margin-top:24px}.ru .q{display:grid;grid-template-columns:112px minmax(0,1fr);align-items:center;min-height:46px}
+.ru .q b{font-size:21px;font-weight:600}.ru .x{position:relative;height:18px}.ru .x i{position:absolute;inset:0 auto 0 0;border-radius:0 4px 4px 0;background:var(--gray)}.ru .x i.ok{background:var(--red)}
+.ru .x>span{position:absolute;top:50%;translate:0 -50%;font-size:15px;line-height:1.2;white-space:nowrap}
+.ru .hd{min-height:0}.ru .hd .x{height:auto;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));font-size:13px;color:var(--mut)}.ru .hd .x>span{position:static;translate:none;font-size:13px;text-align:center}
+.rk{margin-top:22px}.rk .q{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr) 128px;gap:6px 28px;align-items:center;border-top:1px solid var(--line);padding-block:12px}
+.rk .q p{font-size:15px;line-height:1.4;color:var(--mut);margin-top:2px}.rk .x{position:relative;height:18px}.rk .x i{position:absolute;inset:0 auto 0 0;border-radius:0 4px 4px 0;background:var(--gray)}.rk .x i.ok{background:var(--red)}
+.rk .x b{position:absolute;top:50%;translate:0 -50%;font-weight:600;font-size:17px;line-height:1.2;margin-left:4px;padding:0 4px;background:var(--bg);white-space:nowrap}.rk .x u{position:absolute;top:-22px;bottom:-22px;border-left:1.5px dashed var(--mut)}
+.rk .hd+.q .x u{top:-15px}.rk .hd{border:0;padding-block:0 4px;font-size:14px;color:var(--mut)}.rk .hd .x{height:20px}.rk .hd .x>span{position:absolute;white-space:nowrap;translate:-50% 0}
+
+/* deal */
+.deal{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(26px,4.5vw,72px);margin-top:24px}
+.deal dl>div{border-top:1px solid var(--line);padding-block:11px}.deal dt{font-weight:600}
+.five{position:relative}.five svg{display:block;width:100%;height:340px;margin-top:8px;overflow:visible;touch-action:pan-y}
+.five text{font:14px Literata,Georgia,serif;fill:var(--ink)}.five .m{fill:var(--mut);font-size:13px}
+table{border-collapse:collapse;width:100%;font-size:15.5px;line-height:1.4}
+th,td{text-align:start;vertical-align:top;padding:9px 16px 9px 0;border-top:1px solid var(--line)}th{font-weight:600;font-size:14.5px;border-top:0}
+.num td:not(:first-child),.num th:not(:first-child){text-align:end;font-variant-numeric:lining-nums tabular-nums;white-space:nowrap}.num th{vertical-align:bottom}.num td:last-child,.num th:last-child{padding-right:0}
+#yrs th{white-space:normal}
+#mon td:first-child,#mon th:first-child{position:sticky;left:0;background:var(--bg);white-space:nowrap}
+.big{display:grid;gap:22px;align-content:end}.big b{display:block;font-weight:600;font-size:clamp(38px,4.4vw,56px);line-height:1.05}
+.fill{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px clamp(24px,4vw,64px);margin-top:14px}.fill div{border-bottom:1px solid #ffffff99;padding-bottom:8px;min-height:52px;font-size:15px}
+.chk2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px clamp(28px,4.5vw,72px);margin-top:22px}.chk2 div{border-top:1px solid var(--line);padding-top:12px}.chk2 p{margin-top:4px;font-size:16px}
+.how{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px clamp(28px,4.5vw,72px);margin-top:20px;padding-left:20px}.how li{padding-left:2px}
+@media(max-width:860px){.ask,.tw,.two,.deal,.pay,.how{grid-template-columns:minmax(0,1fr)}.sell{grid-template-columns:repeat(2,minmax(0,1fr))}.pay{gap:20px}}
+@media(max-width:600px){body{font-size:16px}#yrs th,#yrs td{font-size:13px;padding-right:5px}#yrs td{white-space:nowrap}#yrs th:last-child,#yrs td:last-child{padding-right:0}.ask dl{grid-template-columns:minmax(0,1fr);gap:9px}.ask dl>div{display:grid;grid-template-columns:minmax(0,9.2em) minmax(0,1fr);gap:12px;align-items:baseline}.ask dt{margin:0;font-size:20px}.first{font-size:14px}.chk2,.fill{grid-template-columns:minmax(0,1fr)}
+.rk .q{grid-template-columns:minmax(0,1fr) 116px;column-gap:12px}.rk .q>div:last-child{text-align:right}.rk .q>div:first-child{grid-column:1/-1}.rk .hd>div:first-child{display:none}.rk .x u{top:-8px;bottom:-14px}
+.ru .q{grid-template-columns:minmax(0,1fr);padding-block:6px;gap:4px}.ru .q.hd>b{display:none}
+.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-top:1px solid var(--line)}.stack td{border:0;padding:3px 0}.stack td:first-child{font-weight:600}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+
+<header class="band top blue"><div class="w">
+<div class="first"><p><span lang="en">Investor plan, <span style="white-space:nowrap">23 December 2026</span></span><span lang="ru">План для инвестора, <span style="white-space:nowrap">23 декабря 2026 г.</span></span></p>
+<div class="sw" role="group" aria-label="Язык / Language"><button type="button" id="lang-ru" aria-pressed="true">Русский</button><button type="button" id="lang-en" aria-pressed="false">English</button></div></div>
+<h1><span lang="en">We need $60,000 in three payments for 30% of the agency</span><span lang="ru">Нам нужно $60&nbsp;000 тремя платежами за&nbsp;30% агентства</span></h1>
+<div class="ask"><div>
+<p lang="en">We are two founders opening a web and app agency for companies in Russia. We need two months to launch: we build the site and the offer, and hire a marketer and a sales person. Then ads bring leads, the sales person calls them, freelancers build, and the two of us go after bigger clients.</p>
+<p lang="ru">Мы, два основателя, открываем агентство веб-разработки и приложений для компаний в России. На запуск нужно два месяца: делаем сайт и предложение, нанимаем маркетолога и менеджера по продажам. Дальше реклама приводит заявки, менеджер их обзванивает, фрилансеры делают проекты, а мы вдвоём ищем клиентов покрупнее.</p>
+</div>
+<dl>
+<div><dt><span lang="en">November 2027</span><span lang="ru">Ноябрь 2027</span></dt><dd><span lang="en">First month when clients pay more than we spend</span><span lang="ru">Первый месяц, когда клиенты платят больше, чем мы тратим</span></dd></div>
+<div><dt><span lang="en">$83,300</span><span lang="ru">$83&nbsp;300</span></dt><dd><span lang="en">Your 30% of payouts by January 2032, before tax. A forecast, not a promise</span><span lang="ru">Ваши 30% выплат к январю 2032 года, до налога. Это прогноз, а не обещание</span></dd></div>
+<div><dt><span lang="en">$40,000</span><span lang="ru">$40&nbsp;000</span></dt><dd><span lang="en">The most you lose if the agency fails its June 2027 check</span><span lang="ru">Максимум, который вы потеряете, если агентство не пройдёт проверку в июне 2027 года</span></dd></div>
+</dl></div>
+<nav class="scroll" id="nav" aria-label="Sections"></nav>
+</div></header>
+
+<main>
+<section class="band" id="timeline"><div class="w">
+<div class="tw"><h2><span lang="en">Eighteen months of work and money on one timeline</span><span lang="ru">Полтора года: работа и деньги на одной шкале</span></h2>
+<p lang="en">The thicker the bar, the more it costs that month. Costs, client payments and the bank balance are drawn to the same scale. Touch any month for details.</p>
+<p lang="ru">Чем толще полоса, тем больше она стоит в этом месяце. Расходы, оплаты клиентов и остаток на счёте показаны в одном масштабе. Нажмите на месяц, чтобы увидеть подробности.</p></div>
+<figure class="fig"><div class="g" id="g" tabindex="0" role="group"></div></figure>
+<p class="s" lang="en" style="margin-top:14px">Numbers under the bars are thousands of dollars. Costs include employer contributions, so our $1,000 each costs the company $1,231. Social media starts in July 2027, once we have finished work to show. The project manager joins in February 2028, when 7 to 10 projects run at once. That month and in April we spend slightly more than clients pay.</p>
+<p class="s" lang="ru" style="margin-top:14px">Числа под столбцами: тысячи долларов. В расходах учтены взносы работодателя, поэтому наши $1000 каждому обходятся компании в $1231. Соцсети начинаем в июле 2027 года, когда есть готовые работы. Менеджер проектов приходит в феврале 2028 года, когда одновременно идут 7–10 проектов. В этом месяце и в апреле тратим чуть больше, чем платят клиенты.</p>
+</div></section>
+
+<section class="band red" id="payments"><div class="w">
+<h2><span lang="en">Each next payment depends on what the last one achieved</span><span lang="ru">Каждый следующий платёж зависит от результата предыдущего</span></h2>
+<div class="pay">
+<div><span lang="en">1 February 2027, at signing</span><span lang="ru">1 февраля 2027 года, при подписании</span><b><span lang="en">$25,000</span><span lang="ru">$25&nbsp;000</span></b><p lang="en">Pays for the launch and the first month of ads.</p><p lang="ru">На запуск и первый месяц рекламы.</p></div>
+<div><span lang="en">May 2027, after the 30 April check</span><span lang="ru">Май 2027 года, после проверки 30 апреля</span><b><span lang="en">$15,000</span><span lang="ru">$15&nbsp;000</span></b><p lang="en">The company and its bank account are open. The marketer and the sales person are working. Ads have brought about 15 leads. The first client has paid.</p><p lang="ru">Компания и счёт открыты. Маркетолог и менеджер по продажам работают. Реклама дала около 15 заявок. Первый клиент заплатил.</p></div>
+<div><span lang="en">July 2027, after the 30 June check</span><span lang="ru">Июль 2027 года, после проверки 30 июня</span><b><span lang="en">$20,000</span><span lang="ru">$20&nbsp;000</span></b><p lang="en">At least 4 clients have paid, and a lead has cost no more than 6,000&nbsp;₽ ($72) on average.</p><p lang="ru">Заплатили минимум 4 клиента, а заявка в среднем стоила не дороже 6000&nbsp;₽ ($72).</p></div>
+</div>
+<p class="end" lang="en">If we miss one of the two June targets, we get one more month and work it for half pay. If we miss both, we close, and you lose up to $40,000. Once the third payment is in, all $60,000 is at risk.</p>
+<p class="end" lang="ru">Если не выполнено одно из двух июньских условий, у нас ещё месяц, и мы работаем его за половину зарплаты. Если не выполнены оба, мы закрываемся, и вы теряете до $40&nbsp;000. После третьего платежа вы рискуете всеми $60&nbsp;000.</p>
+</div></section>
+
+<section class="band" id="launch"><div class="w">
+<h2><span lang="en">Two months to launch, week by week</span><span lang="ru">Два месяца до запуска, по неделям</span></h2>
+<p lang="en">The bank account is the step most likely to run late, so we apply to two banks at once.</p>
+<p lang="ru">Дольше всего может открываться счёт, поэтому подаём заявки сразу в два банка.</p>
+<figure class="wk" id="wk"></figure>
+<div class="lg"><span><i style="background:var(--ink)"></i><span lang="en">the two of us</span><span lang="ru">мы вдвоём</span></span><span><i style="background:var(--gray)"></i><span lang="en">people we hire</span><span lang="ru">те, кого нанимаем</span></span></div>
+</div></section>
+
+<section class="band rule" id="clients"><div class="w">
+<h2><span lang="en">A client we win ourselves leaves nearly as much as four from ads</span><span lang="ru">Клиент, которого нашли мы сами, приносит почти как четыре из рекламы</span></h2>
+<div class="two">
+<div><h3><span lang="en">Ads bring a steady flow</span><span lang="ru">Реклама даёт постоянный поток</span></h3>
+<p lang="en">From September 2027, $2,420 a month on ads brings about 50 leads. The sales person calls each one the same day. One in 20 buys, which makes 2 or 3 clients a month.</p>
+<p lang="ru">С сентября 2027 года $2420 в месяц на рекламу дают около 50 заявок. Менеджер звонит по каждой в тот же день. Покупает одна из 20, это 2–3 клиента в месяц.</p></div>
+<div><h3><span lang="en">Our meetings bring bigger orders</span><span lang="ru">Наши встречи дают заказы крупнее</span></h3>
+<p lang="en">The two of us meet companies, work with partners and run webinars. That brings about one client a month. It is where most of our time goes, along with managing the team every day.</p>
+<p lang="ru">Мы вдвоём встречаемся с компаниями, работаем с партнёрами и проводим вебинары. Это примерно один клиент в месяц. На это уходит большая часть нашего времени. Остальное занимает ежедневное управление командой.</p></div>
+</div>
+<div class="st" id="st"></div>
+<h3 style="margin-top:44px"><span lang="en">What we sell</span><span lang="ru">Что мы продаём</span></h3>
+<ul class="sell" id="sell"></ul>
+<p lang="en" style="margin-top:18px">We lead with MAX, the Russian messenger. <a href="https://ixbt.pro/en/news/2026/07/07/422665-max-dlia-biznesa-zapustili-v-formate-mini-prilozeniia.html">86 million people</a> used it in June 2026, and requests for complex bots in March and April were <a href="https://ppc.world/news/biznes-stal-na-35-chasche-zakazyvat-razrabotku-chat-botov-v-messendzhere-maks/amp/">35% above January</a>.</p>
+<p lang="ru" style="margin-top:18px">Начинаем с MAX: в июне 2026 года мессенджером пользовались <a href="https://ixbt.pro/en/news/2026/07/07/422665-max-dlia-biznesa-zapustili-v-formate-mini-prilozeniia.html">86 млн человек</a>, а запросов на сложных ботов в марте и апреле было <a href="https://ppc.world/news/biznes-stal-na-35-chasche-zakazyvat-razrabotku-chat-botov-v-messendzhere-maks/amp/">на 35% больше, чем в январе</a>.</p>
+</div></section>
+
+<section class="band rule" id="amount"><div class="w">
+<h2><span lang="en">$30,000 would run out in June, $45,000 in September</span><span lang="ru">$30&nbsp;000 закончились бы в июне, $45&nbsp;000 в сентябре</span></h2>
+<p lang="en">At its deepest point, in October 2027, the plan has used $49,300. The other $10,700 lets us survive if clients come three months late, as long as we also halve our own pay. Even at this year's strongest rate, 70.8&nbsp;₽ to the dollar, $60,000 covers the plan.</p>
+<p lang="ru">В самой глубокой точке, в октябре 2027 года, план расходует $49&nbsp;300. Остальные $10&nbsp;700 помогут выжить, если клиенты придут на три месяца позже и мы вдвое урежем свою зарплату. Даже при самом крепком курсе этого года, 70,8&nbsp;₽ за доллар, $60&nbsp;000 на план хватает.</p>
+<figure class="ru" id="ru"></figure>
+</div></section>
+
+<section class="band rule" id="deal"><div class="w">
+<h2><span lang="en">The deal: we split every payout, 30% to you and 70% to us</span><span lang="ru">Условия: каждую выплату делим, 30% вам и 70% нам</span></h2>
+<div class="deal"><dl id="terms"></dl>
+<div><figure class="five"><h3><span lang="en">Your money: payouts minus what you put in</span><span lang="ru">Ваши деньги: выплаты минус вложенное</span></h3><svg id="five" tabindex="0" role="img"></svg><div class="tip" id="tip5" role="status"></div></figure>
+<div class="scroll" style="margin-top:28px"><table class="num" id="yrs"></table></div></div></div>
+</div></section>
+
+<section class="band blue" id="our-side"><div class="w">
+<h2><span lang="en">We put in our work, for less than half of market pay</span><span lang="ru">Мы вкладываем свой труд: получаем меньше половины рыночной зарплаты</span></h2>
+<div class="two"><div>
+<p lang="en">Each of us takes $1,000 a month and turns down better-paid work to do only this. The <a href="https://habr.com/ru/specials/1060148/">median pay in Russian IT</a> is about $2,300 a month. The difference is our investment. We can earn it back only from our share of payouts, so we do well only when you do.</p>
+<p lang="ru">Каждый из нас получает $1000 в месяц и отказывается от более высокого заработка, чтобы заниматься только этим. <a href="https://habr.com/ru/specials/1060148/">Медианная зарплата в российском ИТ</a> около $2300 в месяц. Разница и есть наши вложения. Вернуть их мы можем только из своей доли выплат, поэтому хорошо зарабатываем лишь тогда, когда зарабатываете вы.</p></div>
+<div class="big" style="grid-template-columns:repeat(2,minmax(0,1fr))"><div><b><span lang="en">$157,000</span><span lang="ru">$157&nbsp;000</span></b><span lang="en">pay we give up over five years, both of us together (estimate from the median)</span><span lang="ru">зарплаты мы недополучим вдвоём за пять лет (оценка по медиане)</span></div>
+<div><b><span lang="en">$194,400</span><span lang="ru">$194&nbsp;400</span></b><span lang="en">our 70% of payouts over the same five years, if the plan works</span><span lang="ru">наши 70% выплат за те же пять лет, если план сработает</span></div></div></div>
+<h3 style="margin-top:36px"><span lang="en">About us, to fill in before sending</span><span lang="ru">О нас, заполнить перед отправкой</span></h3>
+<div class="fill" id="fill"></div>
+</div></section>
+
+<section class="band" id="risks"><div class="w">
+<h2><span lang="en">What could go wrong, and what it does to your money</span><span lang="ru">Что может пойти не так и что будет с вашими деньгами</span></h2>
+<p lang="en">The bars show your 30% of payouts by January 2032. In the last five cases they add up to $60,000 only later. The agency can live through any one of these on your $60,000, but maybe not two at once. The June check is there to catch that early. Half of the firms and sole traders registered in Russia in 2022 <a href="https://news.mail.ru/economics/71024391/">had closed by the end of 2025</a>.</p>
+<p lang="ru">Столбцы показывают ваши 30% выплат к январю 2032 года. В последних пяти случаях $60&nbsp;000 набираются только позже. Одну такую проблему агентство на ваши $60&nbsp;000 переживёт, а две сразу могут оказаться не по силам. Июньская проверка нужна, чтобы заметить это рано. Половина компаний и ИП, зарегистрированных в России в 2022 году, <a href="https://news.mail.ru/economics/71024391/">закрылась к концу 2025 года</a>.</p>
+<figure class="rk" id="rk"></figure>
+</div></section>
+
+<section class="band rule" id="sources"><div class="w">
+<h2><span lang="en">Our numbers next to real ones</span><span lang="ru">Наши цифры рядом с реальными</span></h2>
+<table class="stack" style="margin-top:20px" id="src"></table>
+</div></section>
+
+<section class="band rule" id="before"><div class="w">
+<h2><span lang="en">Settle these before any money moves</span><span lang="ru">Что решить до перевода денег</span></h2>
+<div class="chk2" id="bef"></div>
+</div></section>
+
+<section class="band rule" id="months"><div class="w">
+<h2><span lang="en">Every month in numbers</span><span lang="ru">Все месяцы в цифрах</span></h2>
+<div class="scroll" tabindex="0" role="group" aria-label="Все месяцы в цифрах / Every month in numbers" style="margin-top:20px"><table class="num" style="min-width:900px" id="mon"></table></div>
+</div></section>
+
+<section class="band rule" id="counted"><div class="w">
+<h2><span lang="en">How we counted</span><span lang="ru">Как мы считали</span></h2>
+<ul class="how" id="how"></ul>
+<p class="s" lang="en" style="margin-top:22px">This is a forecast, not a promise. Dollars are converted at 82.76&nbsp;₽, the <a href="https://www.cbr.ru/currency_base/daily/">Bank of Russia rate</a> on 23 December 2026. Have a lawyer and a tax adviser check the deal before anyone signs.</p>
+<p class="s" lang="ru" style="margin-top:22px">Это прогноз, а не обещание. Доллары пересчитаны по 82,76&nbsp;₽, <a href="https://www.cbr.ru/currency_base/daily/">курсу Банка России</a> на 23 декабря 2026 года. До подписания условия должны проверить юрист и налоговый консультант.</p>
+</div></section>
+</main>
+
+<script>
+{
+/* ---------- numbers from the model, dollars a month, month 1 = February 2027 ---------- */
+const D={
+us:[2460,2460,2460,2460,2460,2460,2460,2460,2460,2460,2460,2460,2460,2460,2460,2460,2460,2460],
+launch:[2660,1570,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
+marketer:[0,1610,1610,1610,1610,1610,1610,1610,1610,1610,1610,1610,1720,1720,1720,1720,1720,1720],
+sales:[0,600,1190,1280,1280,1380,1490,1610,1740,1840,1760,1760,1750,1870,1770,1890,1770,1770],
+ads:[0,0,1450,1810,2170,2420,2420,2420,2420,2420,2420,2420,2420,2420,2420,2420,2420,2420],
+social:[0,0,0,0,0,420,420,420,420,420,420,420,450,450,450,450,450,450],
+pm:[0,0,0,0,0,0,0,0,0,0,0,0,1870,1870,1870,1870,1870,1870],
+other:[700,880,1290,1310,1320,1360,1360,1360,1360,1360,1360,2230,2880,1800,1800,1800,1800,1800],
+free:[0,0,270,790,1560,2300,2730,4460,6250,8360,9310,9250,8520,8690,10650,11650,10900,11260],
+out:[5820,7120,8270,9250,10410,11950,12480,14330,16250,18470,19340,20150,22060,21270,23130,24250,23380,23740],
+inn:[0,0,1690,1510,4450,4130,9170,10960,14650,20840,19620,20580,21350,26090,21850,27240,26570,29230],
+bank:[19180,12060,5480,12740,6780,18960,15640,12270,10660,13020,13300,13730,13020,17850,16560,19560,22750,19000],
+late:[19180,12060,5340,12530,4340,1100,14990,11510,9740,6860,5530,6680,4430,5540,8250,7440,11320,14070],
+leads:[0,0,17,25,36,44,44,50,50,50,50,50,45,45,45,45,45,45],
+na:[0,0,0,1,1,1,2,3,3,3,2,2,2,3,2,2,2,2],
+nf:[0,0,1,0,1,0,1,1,1,2,1,1,1,2,2,1,1,2],
+rep:[0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,1,1,1],
+payPlan:[[18,2771],[21,3443],[24,3317],[27,3979],[30,5019],[33,5036],[36,6104],[39,7306],[42,5171],[45,6491],[48,6664],[51,6795],[54,6025],[57,8347],[60,6826]],
+payLate:[[18,149],[21,198],[24,1980],[27,2625],[30,3223],[33,4934],[36,4514],[39,4265],[42,5128],[45,4362],[48,6373],[51,4236],[54,6067],[57,5553],[60,6578]],
+payStop:[[8,477]]};
+const M=18,K=5.5,q=s=>document.querySelector(s),root=document.documentElement;
+const t=(e,r)=>`<span lang="en">${e}</span><span lang="ru">${r}</span>`;
+const ME='January February March April May June July August September October November December'.split(' ');
+const MR='январь февраль март апрель май июнь июль август сентябрь октябрь ноябрь декабрь'.split(' ');
+const M3='янв фев мар апр май июн июл авг сен окт ноя дек'.split(' ');
+const yr=m=>2027+Math.floor(m/12),mo=m=>m%12,when=(m,l)=>(l=='ru'?MR:ME)[mo(m)]+' '+yr(m);
+const ue=v=>(v<0?'−':'')+'$'+Math.abs(Math.round(v)).toLocaleString('en-US');
+const ur=v=>{const a=Math.abs(Math.round(v));return(v<0?'−':'')+'$'+(a<1e4?a:String(a).replace(/\B(?=(\d{3})+$)/g,'\u00a0'))};
+const u=v=>t(ue(v),ur(v)),lang=()=>root.dataset.lang,us=v=>lang()=='ru'?ur(v):ue(v);
+const pc=i=>`${(i/M*100).toFixed(3)}%`,px=v=>(v*K/1e3).toFixed(1);
+
+q('#nav').innerHTML=[['timeline','Timeline','График'],['payments','Payments','Платежи'],['launch','Launch','Запуск'],['clients','Clients','Клиенты'],['amount','Why $60,000','Почему $60&nbsp;000'],['deal','The deal','Условия'],['our-side','Our side','Наш вклад'],['risks','Risks','Риски'],['sources','Sources','Источники'],['before','Before signing','До подписания'],['months','By month','По месяцам']].map(([h,e,r])=>`<a href="#${h}">${t(e,r)}</a>`).join('');
+
+/* ---------- timeline x money ---------- */
+const flow=(v,from)=>{ // one bar whose thickness is dollars a month
+  const s=v.findIndex(x=>x),e=v.reduce((a,x,i)=>x?i:a,0),H=Math.max(...v)*K/1e3,c=H/2,h=i=>v[i]*K/2e3,x0=from??s;
+  let d=`M${x0} ${c-h(s)}`;for(let i=s;i<=e;i++){d+=`V${c-h(i)}H${i+1}`}for(let i=e;i>=s;i--){d+=`V${c+h(i)}H${i==s?x0:i}`}
+  return `<svg viewBox="0 0 ${M} ${H}" height="${H}" preserveAspectRatio="none" aria-hidden="true"><path d="${d}Z" fill="var(--ink)"/></svg>`};
+const sales=D.sales.slice();sales[1]=1190; // starts mid-March, so half a month at the full rate
+const rows=[
+ [t('Launch: company, site, laptops','Запуск: фирма, сайт, техника'),t('$4,200 once','$4200 разово'),D.launch],
+ [t('The two of us','Мы вдвоём'),t('$2,460 a month','$2460 в месяц'),D.us],
+ [t('Marketer','Маркетолог'),t('$1,610 a month','$1610 в месяц'),D.marketer],
+ [t('Sales person','Менеджер по продажам'),t('$1,190 a month + 5%','$1190 в месяц + 5%'),sales,1.5],
+ [t('Ads','Реклама'),t('$1,450, later $2,420 a month','$1450, потом $2420 в месяц'),D.ads],
+ [t('Social media, freelance','Соцсети, фрилансер'),t('$420 a month','$420 в месяц'),D.social],
+ [t('Project manager','Менеджер проектов'),t('$1,870 a month','$1870 в месяц'),D.pm],
+ [t('Trips, tools, taxes','Поездки, сервисы, налоги'),t('about $1,600 a month','около $1600 в месяц'),D.other],
+ [t('Freelancers who build','Фрилансеры'),t('42% of each order','42% каждого заказа'),D.free]];
+const nums=(v,lo=[])=>`<div class="n">${v.map((x,i)=>`<i class="${lo.includes(i)?'lo':''}">${Math.round(x/1e3)}</i>`).join('')}</div>`;
+const cols=(v,c)=>v.map((x,i)=>x?`<i class="bar" style="left:${pc(i)};height:${px(x)}px;background:var(--${c})"></i>`:'').join('');
+const Hc=Math.max(...D.inn)*K/1e3+14,Hb=Math.max(...D.bank)*K/1e3+34;
+let line=`M0 ${Hc-px(D.out[0])}`;D.out.forEach((v,i)=>line+=`V${Hc-px(v)}H${i+1}`);
+q('#g').innerHTML=`<div class="grid"></div><div class="hl"><i></i></div>
+${[3,5].map(i=>`<div class="ck" style="left:calc(var(--lab) + (100% - var(--lab))*${i}/${M})"></div>`).join('')}
+<div class="r ax"><div class="l"></div><div class="t">${D.out.map((_,i)=>{const m=i+1,k=mo(m);return`<i>${i==0||k==0?`<b>${yr(m)}</b>`:''}<span class="c3">${t(ME[k].slice(0,3),M3[k])}</span><span class="c1">${t(ME[k][0],M3[k][0].toUpperCase())}</span></i>`}).join('')}</div></div>
+<div class="r my"><div class="l"><b>${t('Your money','Ваши деньги')}</b></div><div class="t"><span class="chip" style="left:0">${u(25000)}</span><span class="chip lo2" style="left:${pc(3)}">${u(15000)}</span><span class="chip" style="left:${pc(5)}">${u(20000)}</span><span class="chip back">${t('first $2,800 to you','первые $2800 вам')}</span></div></div>
+<div class="r chk"><div class="l"><b>${t('Checks before you pay again','Проверки перед новым платежом')}</b></div><div class="t"><span class="dt" style="right:calc(100% - ${pc(3)} + 13px)">${t('30 Apr','30 апр')}</span><i class="dia" style="left:${pc(3)}"></i><i class="dia" style="left:${pc(5)}"></i><span class="dt" style="left:calc(${pc(5)} + 14px)">${t('30 June','30 июня')}</span></div></div>
+${rows.map(([n,c,v,f])=>`<div class="r"><div class="l"><b>${n}</b><span>${c}</span></div><div class="t">${flow(v,f)}</div></div>`).join('')}
+<div class="r sum"><div class="l"><b>${t('We spend','Тратим')}</b><span>${t('thousand $','тыс. $')}</span></div><div class="t">${nums(D.out)}</div></div>
+<div class="r pan"><div class="l"><b>${t('Clients pay','Платят клиенты')}</b><span>${t('<i class="key"></i>what we spend that month','<i class="key"></i>сколько тратим в этом месяце')}</span></div>
+<div class="t base" style="height:${Hc}px">${cols(D.inn,'blue')}<svg viewBox="0 0 ${M} ${Hc}" height="${Hc}" preserveAspectRatio="none" aria-hidden="true" style="position:absolute;inset:0"><path d="${line}" fill="none" stroke="var(--ink)" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>
+<span class="an" style="right:calc(100% - ${pc(9.5)} + 8px);width:${pc(8.6)};text-align:right">${t('November 2027: clients pay more than we spend','Ноябрь 2027: клиенты платят больше, чем мы тратим')}</span><i class="ld" style="left:${pc(9.5)};height:${(Hc-px(D.inn[9])-5).toFixed(1)}px"></i></div></div>
+<div class="r nl" style="min-height:26px"><div class="l"></div><div class="t">${nums(D.inn)}</div></div>
+<div class="r pan"><div class="l"><b>${t('In the bank','На счёте')}</b><span>${t('<i class="key"></i>if clients come three months late','<i class="key"></i>если клиенты придут на три месяца позже')}</span></div>
+<div class="t base" style="height:calc(${Hb}px + var(--up))">${cols(D.bank,'red')}${D.late.map((v,i)=>`<i class="tk" style="left:${pc(i)};bottom:${px(v)}px"></i>`).join('')}
+<span class="an" style="left:calc(${pc(8.5)} + 8px);width:${pc(7.4)}">${t('Lowest after your last payment: $10,700','Минимум после последнего платежа: $10&nbsp;700')}</span><i class="ld" style="left:${pc(8.5)};height:calc(${(Hb-px(D.bank[8])-5).toFixed(1)}px + var(--up))"></i></div></div>
+<div class="r nl" style="min-height:26px"><div class="l"></div><div class="t">${nums(D.bank,[2,8])}</div></div>
+<div class="tip" id="tip" role="status"></div>`;
+
+/* month readout: pointer, touch and arrow keys */
+const g=q('#g'),tip=q('#tip'),hl=q('.hl i'),grid=q('.grid');let cur=-1;
+const line2=(box,rows,head)=>{box.replaceChildren();const b=document.createElement('b');b.textContent=head;box.append(b);for(const[n,v]of rows){const d=document.createElement('div'),s=document.createElement('span'),x=document.createElement('b');s.textContent=n;x.textContent=v;d.append(s,x);box.append(d)}};
+const show=(i,y)=>{cur=i;if(i<0){tip.style.display=hl.style.display='none';return}
+  const L=lang()=='ru',team=D.us[i]+D.marketer[i]+D.sales[i]+D.social[i]+D.pm[i],a=grid.getBoundingClientRect(),b=g.getBoundingClientRect();
+  line2(tip,[[L?'Команда':'Team',us(team)],[L?'Реклама':'Ads',us(D.ads[i])],[L?'Фрилансеры':'Freelancers',us(D.free[i])],[L?'Остальное':'Everything else',us(D.out[i]-team-D.ads[i]-D.free[i])],[L?'Тратим':'We spend',us(D.out[i])],[L?'Платят клиенты':'Clients pay',us(D.inn[i])],[L?'На счёте':'In the bank',us(D.bank[i])],[L?'Если на 3 месяца позже':'If 3 months late',us(D.late[i])],[L?'Заявки':'Leads',D.leads[i]],[L?'Новые заказы':'New orders',D.na[i]+D.nf[i]+D.rep[i]]],when(i+1,lang()).replace(/^./,c=>c.toUpperCase()));
+  hl.style.display=tip.style.display='block';hl.style.left=pc(i);
+  const w=a.width/M,x=a.left-b.left+w*i,W=tip.offsetWidth,H=tip.offsetHeight;
+  tip.style.left=Math.max(0,x+w+10+W>b.width?x-W-10:x+w+10)+'px';tip.style.top=Math.max(50,Math.min(b.height-H,y-H/2))+'px'};
+const at=e=>{const a=grid.getBoundingClientRect(),i=Math.floor((e.clientX-a.left)/a.width*M);return i>=0&&i<M?i:-1};
+g.addEventListener('pointermove',e=>{if(e.pointerType!='touch')show(at(e),e.clientY-g.getBoundingClientRect().top)});
+g.addEventListener('pointerleave',e=>{if(e.pointerType!='touch')show(-1)});
+g.addEventListener('click',e=>{const i=at(e);show(i==cur&&e.pointerType=='touch'?-1:i,e.clientY-g.getBoundingClientRect().top)});
+g.addEventListener('blur',()=>show(-1));
+g.addEventListener('keydown',e=>{const k={ArrowRight:1,ArrowLeft:-1}[e.key];if(k){e.preventDefault();show(Math.max(0,Math.min(M-1,cur+k)),g.offsetHeight*.45)}if(e.key=='Escape')show(-1)});
+
+/* ---------- launch weeks, week 1 = Monday 1 February 2027 ---------- */
+const W=[['Register the company, name the director, choose the tax regime','Регистрация ООО, директор, налоговый режим',0,2,0],
+['Open the bank account','Открыть счёт в банке',2,5,0],
+['Contracts and the personal data notice (lawyer)','Договоры и уведомление о персональных данных (юрист)',1,5,1],
+['Website, offer and price list','Сайт, предложение и прайс',0,7,0],
+['Hire the marketer, who starts on 1 March','Найти маркетолога, выход 1 марта',0,4,0],
+['Hire the sales person, who starts on 15 March','Найти менеджера по продажам, выход 15 марта',2,6,0],
+['Find and test 8 to 10 freelancers','Найти и проверить 8–10 фрилансеров',3,9,0],
+['Meet companies we already know, run the first webinar','Встречи со знакомыми компаниями, первый вебинар',4,9,0],
+['Set up ads, CRM and call tracking (marketer)','Настроить рекламу, CRM и учёт звонков (маркетолог)',4,8.43,1],
+['Ads go live on 1 April','Реклама запущена 1 апреля',8.43]];
+const wd=[['1 Feb','1 фев'],['8','8'],['15','15'],['22','22'],['1 Mar','1 мар'],['8','8'],['15','15'],['22','22'],['29','29']];
+q('#wk').innerHTML=`<div class="q hd"><div></div><div class="x">${wd.map(([e,r])=>`<span>${t(e,r)}</span>`).join('')}</div></div>`+W.map(([e,r,a,b,h])=>`<div class="q"><div>${b?t(e,r):`<b>${t(e,r)}</b>`}</div><div class="x">${b?`<i class="${h?'h':''}" style="left:${a/.09}%;width:${(b-a)/.09}%"></i>`:`<i class="dia" style="left:${a/.09}%;top:8px"></i>`}</div></div>`).join('');
+
+/* ---------- one order, autumn 2027 ---------- */
+const O=[[t('Average order from ads','Средний заказ из рекламы'),3990,'330,000 ₽','330&nbsp;000 ₽',[[1675,'g1'],[967,'g2'],[230,'g3'],[1116,'gb']]],[t('Average order from our meetings','Средний заказ с наших встреч'),7250,'600,000 ₽','600&nbsp;000 ₽',[[3045,'g1'],[4205,'gb']]]];
+q('#st').innerHTML=O.map(([n,p,e,r,s])=>`<div class="o"><div><span>${n}</span><b>${u(p)} (${t(e,r)})</b></div><div class="sg" style="width:${p/72.5}%">${s.map(([v,c])=>`<i class="${c}" style="flex:${v} 1 0">${v>900?u(v):''}</i>`).join('')}</div></div>`).join('')
++`<div class="lg"><span><i class="g1"></i>${t('freelancers','фрилансеры')}</span><span><i class="g2"></i>${t('ads','реклама')}</span><span><i class="g3"></i>${t('sales person, 5%: $230','менеджеру по продажам 5%: $230')}</span><span><i class="gb"></i>${t('left for the team, costs and profit','остаётся на команду, расходы и прибыль')}</span></div><p class="s">${t('Autumn 2027 prices.','Цены осени 2027 года.')}</p>`;
+q('#sell').innerHTML=[['Bot or mini-app in MAX, linked to the client\'s CRM','Бот или мини-приложение в MAX с подключением к CRM','from 250,000 ₽','от 250&nbsp;000 ₽','4 to 6 weeks','4–6 недель'],['Company website or online shop','Сайт компании или интернет-магазин','from 350,000 ₽','от 350&nbsp;000 ₽','6 to 8 weeks','6–8 недель'],['Web service, client portal or app','Веб-сервис, личный кабинет или приложение','from 600,000 ₽','от 600&nbsp;000 ₽','2 to 3 months','2–3 месяца'],['Support after launch','Поддержка после запуска','from 30,000 ₽','от 30&nbsp;000 ₽','every month','каждый месяц']].map(([a,b,c,d,e,f])=>`<li>${t(a,b)}<b>${t(c,d)}</b><span class="s">${t(e,f)}</span></li>`).join('');
+
+/* ---------- how long each amount lasts ---------- */
+const lasts=a=>{let c=a;for(let i=0;i<M;i++){const n=c+D.inn[i]-D.out[i];if(n<0)return i+c/(c-n);c=n}return 0};
+q('#ru').innerHTML=`<div class="q hd"><b></b><div class="x">${D.out.slice(0,12).map((_,i)=>`<span>${t(ME[mo(i+1)][0],M3[mo(i+1)][0].toUpperCase())}</span>`).join('')}</div></div>`+[30000,45000,60000].map(a=>{const m=lasts(a),w=m?m/12*100:100;
+return`<div class="q"><b>${u(a)}</b><div class="x"><i class="${m?'':'ok'}" style="width:${w}%"></i>${m?`<span style="left:calc(${w}% + 10px)">${t('until '+ME[mo(Math.floor(m)+1)],'до '+{5:'июня',8:'сентября'}[mo(Math.floor(m)+1)])}</span>`:`<span style="right:12px;color:var(--on);font-weight:600;font-size:14px">${t('reaches profit in November','доходит до плюса в ноябре')}</span>`}</div></div>`}).join('');
+
+/* ---------- the deal ---------- */
+const law=n=>`https://legalacts.ru/doc/14_FZ-ob-obwestvah-s-ogranichennoj-otvetstvennostju/glava-iii/statja-${n}/`;
+q('#terms').innerHTML=[['You give','Вы даёте','$60,000 in three payments for a 30% share. It is not a loan and we do not pay it back. You earn from payouts.','$60&nbsp;000 тремя платежами за долю 30%. Это не заём, и мы его не возвращаем. Вы зарабатываете на выплатах.'],
+['How we split','Как делим','30% of every payout is yours and 70% is ours, from the first one and for as long as you hold the share.','30% каждой выплаты ваши, 70% наши. Так с первой выплаты и всё время, пока вы владеете долей.'],
+['When we pay out','Когда платим',`When the two of us decide the agency can spare the money, <a href="${law(28)}">once a quarter at most</a> by law. No dates are fixed. This forecast assumes every quarter from July 2028.`,`Когда мы вдвоём решим, что агентству хватает денег. По закону это можно делать <a href="${law(28)}">не чаще раза в квартал</a>. Твёрдых дат нет. В прогнозе платим каждый квартал с июля 2028 года.`],
+['Nobody takes money out alone','Никто не берёт деньги отдельно','All of us are paid on the same day. Our own pay is $1,000 a month each and does not grow in these five years.','Все получают выплату в один день. Наша зарплата $1000 в месяц каждому, и за эти пять лет она не растёт.'],
+['Tax on payouts','Налог с выплат','The agency takes it out before paying you. From 2027 it is <a href="https://knopka.com/blog/category/nalogi/tpost/ndfl-s-dividendov-2027">13% and up</a> if you spend at least 183 days a year in Russia. If you do not, it is <a href="https://glavbuhok.ru/blog/dividendy-nerezidentu-30-procentov-2027/">30%</a>, unless a tax treaty lowers it. All payouts on this page are before this tax.','Агентство удержит его до выплаты. С 2027 года это <a href="https://knopka.com/blog/category/nalogi/tpost/ndfl-s-dividendov-2027">от 13%</a>, если вы проводите в России не меньше 183 дней в году. Если меньше, то <a href="https://glavbuhok.ru/blog/dividendy-nerezidentu-30-procentov-2027/">30%</a>, но ставку может снизить налоговый договор. Все выплаты на этой странице указаны до этого налога.'],
+['What you see','Что вы видите','Every month: the bank statement, leads, orders and spending next to this plan.','Каждый месяц: выписка со счёта, заявки, заказы и расходы рядом с этим планом.']].map(([a,b,c,d])=>`<div><dt>${t(a,b)}</dt><dd>${t(c,d)}</dd></div>`).join('');
+const net=(put,pay,n)=>{const r=[0];let b=0;for(let m=1;m<=n;m++){b-=put[m]||0;for(const[k,v]of pay)if(k==m)b+=v;r.push(b)}return r};
+const nP=net({1:25000,4:15000,6:20000},D.payPlan,60),nL=net({1:25000,4:15000,7:20000},D.payLate,60),nS=net({1:25000,4:15000},D.payStop,8);
+const svg=q('#five'),tip5=q('#tip5');let geo;
+const five=()=>{const w=svg.clientWidth,h=340,l=44,ph=w<480,r=ph?10:148,x=m=>l+m*(w-l-r)/60,y=v=>14+(40e3-v)*(h-44)/106e3;geo={x,y,l,w,r,h};
+  const p=a=>a.reduce((d,v,m)=>m?d+`H${x(m).toFixed(1)}V${y(v).toFixed(1)}`:d,`M${x(0)} ${y(0)}`);
+  const T=(X,Y,e,rr,a='start',c='')=>`<text x="${X}" y="${Y}" text-anchor="${a}" class="${c}" lang="en">${e}</text><text x="${X}" y="${Y}" text-anchor="${a}" class="${c}" lang="ru">${rr}</text>`;
+  const R1=v=>Math.round(v/100)*100,end=(v0,e,rr,v=R1(v0))=>ph?T(w-r,y(v)-9,`${e} +${ue(v)}`,`${rr} +${ur(v)}`,'end'):T(x(60)+10,y(v)-3,e,rr)+T(x(60)+10,y(v)+14,'+'+ue(v),'+'+ur(v));
+  svg.innerHTML=[-60,-30,30].map(v=>`<line x1="${l}" x2="${w-r}" y1="${y(v*1e3)}" y2="${y(v*1e3)}" stroke="var(--line)"/>`).join('')+[-60,-30,0,30].map(v=>`<text class="m" x="${l-8}" y="${y(v*1e3)+4}" text-anchor="end">${v?(v<0?'−':'+')+'$'+Math.abs(v)+'k':'0'}</text>`).join('')
+  +`<line x1="${l}" x2="${w-r}" y1="${y(0)}" y2="${y(0)}" stroke="var(--ink)"/>`+[0,1,2,3,4].map(i=>{const a=i?11+12*(i-1):0,b=11+12*i;return`<text class="m" x="${x((a+b)/2)}" y="${h-4}" text-anchor="middle">${2027+i}</text>`+(i?`<line x1="${x(a)}" x2="${x(a)}" y1="${h-24}" y2="${h-18}" stroke="var(--soft)"/>`:'')}).join('')
+  +`<path d="${p(nL)}" fill="none" stroke="var(--mut)" stroke-width="2"/><path d="${p(nS)}" fill="none" stroke="var(--ink)" stroke-width="2"/><path d="${p(nP)}" fill="none" stroke="var(--red)" stroke-width="2.5"/>`
+  +`<path d="M${x(8)} ${y(-39.5e3)-7}V${y(20e3)+24}" stroke="var(--ink)"/>`+T(x(8)-4>l?x(8)-4:l,y(20e3),'If we close in June 2027','Если закроемся в июне 2027')+T(x(8)-4>l?x(8)-4:l,y(20e3)+17,ue(-39500),ur(-39500))
+  +[[51,0,'April 2031','апрель 2031',1]].map(([m,v,e,rr])=>`<circle cx="${x(m)}" cy="${y(v)}" r="5" fill="var(--red)" stroke="var(--bg)" stroke-width="2"/>`+T(x(m)-8,y(v)-10,e,rr,'end')).join('')
+  +[[60,nP[60],'red'],[60,nL[60],'mut'],[8,nS[8],'ink']].map(([m,v,c])=>`<circle cx="${x(m)}" cy="${y(v)}" r="4.5" fill="var(--${c})" stroke="var(--bg)" stroke-width="2"/>`).join('')
+  +end(nP[60],'As planned','По плану')+(ph?`<path d="M${x(60)} ${y(nL[60])+8}V${y(-46e3)+6}" stroke="var(--mut)"/>`+T(w-r,y(-46e3)+20,'Three months late','На 3 месяца позже','end')+T(w-r,y(-46e3)+35,'about even','около нуля','end'):T(x(60)+10,y(nL[60])-3,'Three months late','На 3 месяца позже')+T(x(60)+10,y(nL[60])+14,'about even','около нуля'))
+  +`<line id="xh" y1="14" y2="${h-30}" stroke="var(--ink)" visibility="hidden"/>`};
+let c5=-1;const show5=m=>{c5=m;const X=q('#xh');if(m<0||!X){tip5.style.display='none';X?.setAttribute('visibility','hidden');return}
+  const L=lang()=='ru',s=v=>(v>0?'+':'')+us(v),px5=geo.x(m);X.setAttribute('x1',px5);X.setAttribute('x2',px5);X.setAttribute('visibility','visible');
+  line2(tip5,[[L?'По плану':'As planned',s(nP[m])],[L?'На три месяца позже':'Three months late',s(nL[m])],...(m<=8?[[L?'Если закроемся':'If we close',s(nS[m])]]:[])],when(m,lang()).replace(/^./,c=>c.toUpperCase()));
+  tip5.style.display='block';const W=tip5.offsetWidth;tip5.style.left=Math.max(0,px5+12+W>geo.w?px5-W-12:px5+12)+'px';tip5.style.top='64px'};
+const m5=e=>{const a=svg.getBoundingClientRect(),m=Math.round((e.clientX-a.left-geo.l)/(geo.w-geo.l-geo.r)*60);return m>=1&&m<=60?m:-1};
+svg.addEventListener('pointermove',e=>show5(m5(e)));svg.addEventListener('pointerdown',e=>show5(m5(e)));svg.addEventListener('pointerleave',()=>show5(-1));svg.addEventListener('blur',()=>show5(-1));
+svg.addEventListener('keydown',e=>{const k={ArrowRight:3,ArrowLeft:-3}[e.key];if(k){e.preventDefault();show5(Math.max(3,Math.min(60,(c5<0?0:c5)+k)))}if(e.key=='Escape')show5(-1)});
+const ro=new ResizeObserver(five);ro.observe(svg);
+q('#yrs').innerHTML=`<thead><tr>${[['Year to','Год до'],['Clients pay','Платят клиенты'],['Profit','Прибыль'],['New orders','Новые заказы'],['Paid to you','Вам'],['Paid to us','Нам']].map(([a,b])=>`<th>${t(a,b)}</th>`).join('')}</tr></thead><tbody>${[[0,107.6,-46.3,28,0,0],[1,331.1,37.2,55,9.5,22.2],[2,423,69.4,61,20.1,47],[3,476.2,86.8,64,25.6,59.8],[4,511.9,94.5,62,28,65.3]].map(r=>`<tr><td>${t(`Jan ${2028+r[0]}`,`янв ${2028+r[0]}`)}</td>${r.slice(1).map((v,i)=>`<td>${i==2?v:u(v*1e3)}</td>`).join('')}</tr>`).join('')}</tbody>`;
+
+/* ---------- blanks, risks, sources, checks ---------- */
+q('#fill').innerHTML=[['Founder 1: name, past work and results','Основатель 1: имя, прошлые проекты и результаты'],['Founder 2: name, past work and results','Основатель 2: имя, прошлые проекты и результаты'],['Income founder 1 gives up each month','От какого дохода в месяц отказывается основатель 1'],['Income founder 2 gives up each month','От какого дохода в месяц отказывается основатель 2'],['First companies we will call','Компании, которым позвоним первыми'],['Who will be the director in Russia','Кто будет директором в России']].map(([a,b])=>`<div>${t(a,b)}</div>`).join('');
+const R=[['As planned','По плану','','',83300,'April 2031','апрель 2031'],
+['Clients come three months late and orders are 10% smaller','Клиенты на три месяца позже, заказы на 10% меньше','We halve our own pay from July 2027 to January 2028, hold ads and hire the project manager later.','Вдвое режем свою зарплату с июля 2027 по январь 2028 года, держим рекламу, менеджера проектов нанимаем позже.',60200,'January 2032','январь 2032'],
+['Freelancers cost 5 points more','Фрилансеры дороже на 5 пунктов','Eight to ten tested people, and a fixed price agreed before we sign with the client.','8–10 проверенных людей и твёрдая цена до договора с клиентом.',59600,'spring 2032','весна 2032'],
+['One lead in 25 buys, not one in 20','Покупает одна заявка из 25, а не из 20','Same-day calls, a script, and we switch off ads that bring empty leads.','Звонок в тот же день, сценарий разговора, отключаем рекламу с пустыми заявками.',57400,'spring 2032','весна 2032'],
+['Orders are 15% smaller','Заказы на 15% меньше','No orders under 200,000 ₽, and support is offered with every project.','Не берём заказы меньше 200&nbsp;000 ₽, к каждому проекту предлагаем поддержку.',51100,'summer 2032','лето 2032'],
+['We bring in a third fewer clients ourselves','Сами находим на треть меньше клиентов','We set a weekly number of meetings and count them every Friday.','Ставим норму встреч на неделю и считаем их каждую пятницу.',40500,'early 2033','начало 2033'],
+['Half the repeat orders and support contracts','Вдвое меньше повторных заказов и поддержки','Support is offered at handover, and every client gets a call three months later.','Поддержку предлагаем при сдаче, через три месяца звоним каждому клиенту.',37100,'late 2033','конец 2033']];
+q('#rk').innerHTML=`<div class="q hd"><div></div><div class="x"><span style="left:48%">${t('your $60,000','ваши $60&nbsp;000')}</span></div><div>${t('$60,000 reached','$60&nbsp;000 наберётся')}</div></div>`+R.map(([a,b,c,d,v,e,f],i)=>`<div class="q"><div><b>${t(a,b)}</b>${c?`<p>${t(c,d)}</p>`:''}</div><div class="x"><i class="${i?'':'ok'}" style="width:${v/1250}%"></i><u style="left:48%"></u><b style="left:${v/1250}%">${u(v)}</b></div><div>${t(e,f)}</div></div>`).join('');
+const A=(h,n)=>`<a href="${h}">${n}</a>`,ax=A('https://axdigital.ru/blog/lidogeneraciya-b2b-kanaly-cpl-2026/','AXDigital');
+const S=[['A lead from ads: 7,000 ₽ in April, 4,000 ₽ from September','Заявка из рекламы: 7000 ₽ в апреле, 4000 ₽ с сентября','A web studio pays about 4,000 ₽. An IT integrator went from 8,200 to 2,400 ₽ in four months.','Веб-студия платит около 4000 ₽. ИТ-интегратор за четыре месяца снизил цену с 8200 до 2400 ₽.',A('https://up-advert.ru/cases/lidogeneraciya-dlya-veb-studii','Up-Advert')+', '+ax],
+['3% of leads buy at first, 5% from September','Сначала покупают 3% заявок, с сентября 5%','The same integrator closed 4 or 5 deals from 69 leads, 6 to 7%.','Тот же интегратор закрывал 4–5 сделок из 69 заявок, 6–7%.',ax],
+['Orders of 330,000 ₽ from ads and 600,000 ₽ from our meetings by autumn 2027','К осени 2027 года заказы по 330&nbsp;000 ₽ из рекламы и 600&nbsp;000 ₽ с наших встреч','Mini-app from 200,000 ₽, online shop from 300,000 ₽, company site 350,000 to 800,000 ₽.','Мини-приложение от 200&nbsp;000 ₽, магазин от 300&nbsp;000 ₽, сайт компании 350&nbsp;000–800&nbsp;000 ₽.',A('https://promaren.ru/prices/','PROMAREN')+', '+A('https://vc.ru/dev/2791814-skolko-stoit-sait-v-2026-godu','vc.ru')],
+['Marketer: 110,000 ₽ before tax','Маркетолог: 110&nbsp;000 ₽ до налога','Median offer 99,100 ₽ in autumn 2026.','Медиана предложений 99&nbsp;100 ₽ осенью 2026 года.',A('https://hh.ru/blog/marketer','hh.ru')],
+['Sales person: 80,000 ₽ plus 5%, about 110,000 to 125,000 ₽ in all','Менеджер по продажам: 80&nbsp;000 ₽ плюс 5%, всего около 110&nbsp;000–125&nbsp;000 ₽','Median offer above 100,000 ₽ in May 2026.','Медиана предложений выше 100&nbsp;000 ₽ в мае 2026 года.',A('https://finance.rambler.ru/money/56463551-menedzhery-po-prodazham-kassiry-i-kurery-stali-samymi-vostrebovannymi-professiyami-po-kolichestvu-vakansiy/','Rambler')],
+['Profit of 11% in year 2 and 16% in year 3','Прибыль 11% во 2-й год и 16% в 3-й','Agencies average 13%. Studios of up to 10 people make about 19%.','У агентств в среднем 13%, у студий до 10 человек около 19%.',A('https://www.sostav.ru/blogs/289099/88502','Sostav')],
+['Freelancers take 42% of an order','Фрилансеры получают 42% заказа','We found no reliable figure. We test it on the first three projects.','Надёжных данных мы не нашли. Проверим на первых трёх проектах.',t('our assumption','наше допущение')]];
+q('#src').innerHTML=`<thead><tr>${[['In this plan','В этом плане'],['What we found','Что мы нашли'],['Source','Источник']].map(([a,b])=>`<th>${t(a,b)}</th>`).join('')}</tr></thead><tbody>${S.map(([a,b,c,d,l])=>`<tr><td>${t(a,b)}</td><td>${t(c,d)}</td><td>${l}</td></tr>`).join('')}</tbody>`;
+q('#bef').innerHTML=[['Whether you are allowed to invest','Можно ли вам вкладывать',`US persons may not make <a href="https://ofac.treasury.gov/faqs/1049">new investments in Russia</a>. UK persons may not <a href="https://www.gov.uk/government/publications/russia-sanctions-guidance/russia-sanctions-guidance">buy a share</a> in a Russian company. The EU limits some IT services for Russian companies. Russia itself asks investors from “unfriendly” countries for <a href="https://gsl.org/ru/press-center/press/poluchenie-razresheniya-pravitelstvennoj-komissii-minfina-na-sdelki-v-2026-godu/">permission</a>. Ask a sanctions lawyer first.`,`Гражданам и компаниям США запрещены <a href="https://ofac.treasury.gov/faqs/1049">новые вложения в России</a>. Британцам нельзя <a href="https://www.gov.uk/government/publications/russia-sanctions-guidance/russia-sanctions-guidance">покупать доли</a> в российских компаниях. ЕС ограничивает часть ИТ-услуг для российских компаний. Инвесторам из «недружественных» стран нужно <a href="https://gsl.org/ru/press-center/press/poluchenie-razresheniya-pravitelstvennoj-komissii-minfina-na-sdelki-v-2026-godu/">разрешение</a> российских властей. Сначала спросите юриста по санкциям.`],
+['How your money goes in','Как оформить ваши деньги',`Most of the $60,000 should go into the agency's assets, with only a small charter capital. <a href="${law(29)}">The law stops payouts</a> while net assets are below the charter capital, and our first year is a loss. Ask the lawyer whether that loss must be earned back first. If so, payouts start in spring 2029 and your five-year total is about $72,500.`,`Основную часть $60&nbsp;000 лучше внести вкладом в имущество агентства, а уставный капитал оставить небольшим. <a href="${law(29)}">Закон запрещает выплаты</a>, пока чистые активы меньше уставного капитала, а первый год у нас убыточный. Спросите юриста, нужно ли сначала покрыть этот убыток. Если да, выплаты начнутся весной 2029 года, и за пять лет вы получите около $72&nbsp;500.`],
+['Who will be the director','Кто будет директором',`A foreigner without a residence permit or citizenship of a Eurasian Economic Union country <a href="https://www.sostav.ru/blogs/280955/118767">needs a work permit</a>. If we have to hire a director in Russia, that pay is not in the plan yet.`,`Иностранцу без вида на жительство или гражданства страны ЕАЭС <a href="https://www.sostav.ru/blogs/280955/118767">нужно разрешение на работу</a>. Если придётся нанять директора в России, его зарплаты в плане пока нет.`],
+['You hold the share yourself','Долю держите на себя',`If another company owns more than 25%, the agency <a href="https://spmag.ru/articles/limit-dohodov-po-usn-po-godam">loses the simplified tax</a> this plan is built on.`,`Если больше 25% принадлежит другой компании, агентство <a href="https://spmag.ru/articles/limit-dohodov-po-usn-po-godam">теряет упрощённый налог</a>, на котором построен план.`],
+['The bank account','Счёт в банке',`Banks check the owners and <a href="https://www.sostav.ru/blogs/280955/118767">may refuse</a> a firm with no staff or office. No account means no second payment.`,`Банки проверяют владельцев и <a href="https://www.sostav.ru/blogs/280955/118767">могут отказать</a> фирме без сотрудников и офиса. Нет счёта, нет второго платежа.`],
+['Where we may advertise','Где можно рекламироваться',`From 1 January 2027 ads on Telegram, YouTube and Instagram <a href="https://t-j.ru/news/fas-shtraf-za-telegram/">bring fines</a>. We use Yandex Direct and VK. Before the first lead we <a href="https://timeweb.com/ru/blog/authors/timeweb/articles/uvedomlenie-v-roskomnadzor-o-personalnyh-dannyh/">notify Roskomnadzor</a> that we collect personal data.`,`С 1 января 2027 года за рекламу в Telegram, YouTube и Instagram <a href="https://t-j.ru/news/fas-shtraf-za-telegram/">штрафуют</a>. Берём Яндекс Директ и VK. До первой заявки <a href="https://timeweb.com/ru/blog/authors/timeweb/articles/uvedomlenie-v-roskomnadzor-o-personalnyh-dannyh/">уведомляем Роскомнадзор</a> о сборе персональных данных.`],
+['How we sign freelancers','Как оформляем фрилансеров',`We pay for finished work and spread it over 8 to 10 people, because steady freelancers <a href="https://buh.ru/articles/ogranicheniya-na-rabotu-s-samozanyatymi-s-1-oktyabrya-2026-goda.html">can be treated as employees</a>, with fines.`,`Платим за готовый результат и делим работу на 8–10 человек, потому что постоянных самозанятых <a href="https://buh.ru/articles/ogranicheniya-na-rabotu-s-samozanyatymi-s-1-oktyabrya-2026-goda.html">могут признать сотрудниками</a>, со штрафами.`]].map(([a,b,c,d])=>`<div><h3>${t(a,b)}</h3><p>${t(c,d)}</p></div>`).join('');
+q('#mon').innerHTML=`<thead><tr>${[['Month','Месяц'],['Leads','Заявки'],['New orders','Заказы'],['Team','Команда'],['Ads','Реклама'],['Freelancers','Фрилансеры'],['Other','Остальное'],['We spend','Тратим'],['Clients pay','Клиенты'],['In the bank','На счёте'],['If late','Если позже']].map(([a,b])=>`<th>${t(a,b)}</th>`).join('')}</tr></thead><tbody>${D.out.map((o,i)=>{const T=D.us[i]+D.marketer[i]+D.sales[i]+D.social[i]+D.pm[i];return`<tr><td>${t(when(i+1),when(i+1,'ru'))}</td><td>${D.leads[i]}</td><td>${D.na[i]+D.nf[i]+D.rep[i]}</td>${[T,D.ads[i],D.free[i],o-T-D.ads[i]-D.free[i],o,D.inn[i],D.bank[i],D.late[i]].map(v=>`<td>${u(v)}</td>`).join('')}</tr>`}).join('')}</tbody>`;
+q('#how').innerHTML=[['Ad orders pay half at signing and half at handover two months later. Our own orders pay 40%, 30% and 30%. We assume 15% of final payments come a month late and 2% never come.','Заказы из рекламы платят половину при подписании и половину при сдаче через два месяца. Наши заказы платят 40%, 30% и 30%. Считаем, что 15% последних платежей приходят на месяц позже, а 2% не приходят совсем.'],
+['Three clients in ten stay on support at 30,000 ₽ a month, and 5% of them leave each month. Repeat orders grow from 1 in the first year to 17 in the third.','Трое из десяти клиентов остаются на поддержке за 30&nbsp;000 ₽ в месяц, каждый месяц уходит 5% из них. Повторных заказов 1 в первый год и 17 в третий.'],
+['The team\'s pay rises 7% a year and ours does not. Prices rise 6 to 9% a year.','Зарплаты команды растут на 7% в год, наши нет. Цены растут на 6–9%.'],
+['Our $1,000 each is before income tax, about $870 in hand at the 13% rate. It stays the same for all five years.','Наши $1000 каждому до налога, на руки около $870 при ставке 13%. Все пять лет сумма одна и та же.'],
+['Taxes: 15% of income minus costs, at least 1% of income. Once sales pass 20 million ₽ in a year, 5% VAT is added, and we absorb half of it.','Налоги: 15% с доходов минус расходы, но не меньше 1% дохода. Когда продажи за год превышают 20 млн ₽, добавляется НДС 5%, половину берём на себя.'],
+['We set aside 5% of everything except freelancers for the unplanned.','На непредвиденное закладываем 5% всех расходов, кроме фрилансеров.'],
+['In this forecast we pay out every quarter from July 2028: 90% of the cash above a month and a half of costs.','В прогнозе платим каждый квартал с июля 2028 года: 90% денег сверх запаса на полтора месяца расходов.'],
+['The dollar rate stays at 82.76 ₽ for the whole period. Dates after January 2032 carry the same growth on and are rough.','Курс весь срок 82,76 ₽ за доллар. Даты после января 2032 года продолжают тот же рост и приблизительны.']].map(([a,b])=>`<li>${t(a,b)}</li>`).join('');
+
+/* ---------- language ---------- */
+const set=l=>{root.dataset.lang=root.lang=l;document.title=l=='ru'?'План агентства для инвестора':'Agency investor plan';for(const k of['en','ru'])q('#lang-'+k).setAttribute('aria-pressed',k==l);show(-1);show5(-1);
+  g.setAttribute('aria-label',l=='ru'?'График на 18 месяцев: расходы, оплаты клиентов и остаток на счёте. Стрелки влево и вправо переключают месяц.':'Timeline of 18 months: costs, client payments and the bank balance. Left and right arrows move by month.');
+  svg.setAttribute('aria-label',l=='ru'?'Ваши деньги за пять лет: по плану плюс $23 300, на три месяца позже около нуля, при закрытии в июне 2027 года минус $39 500':'Your money over five years: plus $23,300 as planned, about even if three months late, minus $39,500 if we close in June 2027');};
+for(const k of['en','ru'])q('#lang-'+k).addEventListener('click',()=>set(k));
+set(location.hash=='#en'?'en':'ru'); // opens in Russian; add #en to the address to open it in English
+addEventListener('hashchange',()=>{if(/^#(ru|en)$/.test(location.hash))set(location.hash.slice(1))});
+}
+</script>
+</body>
+</html>
