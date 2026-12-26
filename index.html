@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
 <title>План агентства для инвестора</title>
-<meta name="claude:search" content="Short, very simple investor plan for a small web agency in Russia: how much the investor pays each month and for what, three sliders (clients per month, what one client pays, margin) that show what the investor gets back by year, and what happens if something goes wrong. Opens in Russian, switches to English.">
+<meta name="claude:search" content="Short, very simple investor plan for a small web agency in Russia: how much the investor pays each month and for what, four sliders (clients per month, monthly growth, what one client pays, margin) that show what the investor takes out in 2027, and what happens if something goes wrong. Opens in Russian, switches to English.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400..700&display=swap">
 <style>:root{color-scheme:light;--bg:#fff;--ink:#11181a;--mut:#56626a;--line:#d9dfe2;--soft:#eef1f2;--green:#0b7a57;--band:#0a5a43}
@@ -35,8 +35,8 @@ h2{font-size:clamp(27px,3.2vw,38px);line-height:1.14;letter-spacing:-.02em;text-
 
 /* what you get */
 .get{background:var(--band);color:#fff}.get .lead{max-width:none}
-.calc{display:grid;grid-template-columns:minmax(0,430px) minmax(0,1fr);gap:40px clamp(40px,7vw,96px);margin-top:34px;align-items:start}
-.sl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;align-items:baseline}.sl+.sl{margin-top:12px}.sl b{font-size:24px;white-space:nowrap}
+.calc{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:40px clamp(36px,6vw,76px);margin-top:34px;align-items:start}
+.sl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;align-items:baseline}.sl+.sl{margin-top:6px}.sl b{font-size:24px;white-space:nowrap}
 .sl small{font-size:16px;color:#ffffffc4;margin-left:9px}
 .sl input{-webkit-appearance:none;appearance:none;grid-column:1/-1;width:100%;height:44px;margin:0;background:none;cursor:pointer;touch-action:pan-y}
 .sl input:focus{outline:none}
@@ -48,25 +48,28 @@ h2{font-size:clamp(27px,3.2vw,38px);line-height:1.14;letter-spacing:-.02em;text-
 .sums{margin-top:14px;border-top:1px solid #ffffff66;padding-top:12px}.sums p{color:#ffffffc4;font-size:17px}
 .sums li{display:flex;justify-content:space-between;gap:12px;padding:5px 0}.sums li:last-child{font-size:24px;font-weight:600}
 table{width:100%;border-collapse:collapse;text-align:left}th{font-weight:400}thead th{font-size:17px;line-height:1.25;color:#ffffffc4;vertical-align:bottom;padding:0 14px 10px 0}
-tbody th,tbody td{border-top:1px solid #ffffff40;padding:13px 14px 13px 0}tbody th{width:4.2em}tbody td:nth-child(2){width:8.6em;font-weight:600}
-td div{display:flex;align-items:center;gap:10px}td i{flex:none;height:26px;width:calc(var(--h)*(100% - 96px));border-radius:3px;background:#8adcb9}td b{white-space:nowrap}[data-y=y0]{display:none}
+tbody th,tbody td{border-top:1px solid #ffffff40;padding:13px 14px 13px 0}tbody th{width:5.6em}tbody td{font-weight:600}tbody td:nth-child(2){width:5.4em}tbody td:nth-child(3){width:6.4em}
+td div{display:flex;align-items:center;gap:10px}td i{flex:none;height:26px;width:calc(var(--h)*(100% - 96px));border-radius:3px;background:#8adcb9}td b{white-space:nowrap}[data-y=y0],[data-y=y1]{display:none}
+.how{color:#ffffffc4;font-size:17px;margin-top:16px;text-wrap:pretty}
 
 /* if something goes wrong */
 .risks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px clamp(24px,4vw,52px);margin-top:26px}
 .risks li{border-top:2px solid var(--ink);padding-top:13px}.risks p{margin-top:5px;text-wrap:pretty}
 footer{color:var(--mut);font-size:16px;padding:0 max(5vw,18px) 42px}
-@media(max-width:860px){.calc,.risks{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:1120px){td div{flex-direction:column-reverse;align-items:flex-start;gap:6px}td i{height:6px;width:calc(var(--h)*100%)}}
+@media(max-width:980px){.calc{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:860px){.risks{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:760px){.full{display:none}.short{display:inline}
  .cal{background:none}.cal ul{background:linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/calc(100%/6) 100%}
  .cal ol{padding-bottom:12px}.cal ol li{padding:0;text-align:center;font-size:16px}.cal ol b{font-size:clamp(13px,3.6vw,24px)}.cal ul li{min-height:42px;padding:0 10px;font-size:16px}.once i{margin-right:0}.once>span:last-child{padding-right:10px}
- .sl small{display:block;margin:0;line-height:1.2}tbody th{width:3.4em}tbody td:nth-child(2){width:5.1em}td i{width:calc(var(--h)*(100% - 88px))}}
+ .sl small{display:block;margin:0;line-height:1.2}thead th{font-size:16px;padding-right:8px}tbody th,tbody td{padding-right:8px}tbody th{width:3.4em}tbody td:nth-child(2){width:4.7em}tbody td:nth-child(3){width:5.6em}}
 </style>
 </head>
 <body>
 <header class="band head"><div class="in">
 <div class="top"><p><span lang="en">Plan for the investor</span><span lang="ru">План для инвестора</span></p><div class="sw" role="group" aria-label="Язык / Language"><button type="button" id="lang-ru" aria-pressed="true">Русский</button><button type="button" id="lang-en" aria-pressed="false">English</button></div></div>
 <h1><span lang="en">We need $40,000 for six months</span><span lang="ru">Нам нужно $40 000 на шесть месяцев</span></h1>
-<p class="lead"><span lang="en">You pay only for what is already running. From August you pay nothing: the agency lives on its own money.</span><span lang="ru">Вы платите только за то, что уже работает. С августа не платите ничего: агентство живёт на свои деньги.</span></p>
+<p class="lead"><span lang="en">You pay only for what is already running. From August you stop paying and start getting paid.</span><span lang="ru">Вы платите только за то, что уже работает. С августа вы больше не платите, а получаете.</span></p>
 <div class="cal"><ol><li><span><span class="full"><span lang="en">February</span><span lang="ru">Февраль</span></span><span class="short"><span lang="en">Feb</span><span lang="ru">Фев</span></span></span><b><span lang="en">$3,000</span><span lang="ru">$3000</span></b></li><li><span><span class="full"><span lang="en">March</span><span lang="ru">Март</span></span><span class="short"><span lang="en">Mar</span><span lang="ru">Мар</span></span></span><b><span lang="en">$7,000</span><span lang="ru">$7000</span></b></li><li><span><span class="full"><span lang="en">April</span><span lang="ru">Апрель</span></span><span class="short"><span lang="en">Apr</span><span lang="ru">Апр</span></span></span><b><span lang="en">$7,500</span><span lang="ru">$7500</span></b></li><li><span><span class="full"><span lang="en">May</span><span lang="ru">Май</span></span><span class="short"><span lang="en">May</span><span lang="ru">Май</span></span></span><b><span lang="en">$7,500</span><span lang="ru">$7500</span></b></li><li><span><span class="full"><span lang="en">June</span><span lang="ru">Июнь</span></span><span class="short"><span lang="en">Jun</span><span lang="ru">Июн</span></span></span><b><span lang="en">$7,500</span><span lang="ru">$7500</span></b></li><li><span><span class="full"><span lang="en">July</span><span lang="ru">Июль</span></span><span class="short"><span lang="en">Jul</span><span lang="ru">Июл</span></span></span><b><span lang="en">$7,500</span><span lang="ru">$7500</span></b></li></ol>
 <ul>
 <li style="grid-column:1/13"><span><span lang="en">Pay for the two of us</span><span lang="ru">Зарплата нам двоим</span></span><span><span class="full"><span lang="en">$2,000 a month</span><span lang="ru">$2000 в месяц</span></span><span class="short"><span lang="en">$2,000/mo</span><span lang="ru">$2000/мес</span></span></span></li>
@@ -77,51 +80,62 @@ footer{color:var(--mut);font-size:16px;padding:0 max(5vw,18px) 42px}
 </ul></div>
 </div></header>
 <main>
-<section class="band get"><div class="in"><h2 aria-live="polite"><span lang="en" data-k="head">You put in $40,000 and get about $460,000</span><span lang="ru" data-k="head">Вы вкладываете $40 000 и получаете около $460 000</span></h2>
-<p class="lead"><span lang="en" data-k="back">That is by 2032. Your $40,000 is back in 2029.</span><span lang="ru" data-k="back">Это к 2032 году. Свои $40 000 вы вернёте в 2029 году.</span> <span lang="en">This is a forecast, not a promise.</span><span lang="ru">Это прогноз, а не обещание.</span></p>
+<section class="band get"><div class="in"><h2 aria-live="polite"><span lang="en" data-k="head">You put in $40,000 and take out about $80,000 in 2027</span><span lang="ru" data-k="head">Вы вкладываете $40 000 и в 2027 году забираете около $80 000</span></h2>
+<p class="lead"><span lang="en" data-k="back">Your $40,000 is back in October, and you earn about $40,000 more.</span><span lang="ru" data-k="back">Свои $40 000 вы вернёте в октябре и ещё около $40 000 заработаете.</span> <span lang="en">Half of the profit stays yours after that too. This is a plan, not a promise.</span><span lang="ru">Половина прибыли ваша и дальше. Это план, а не обещание.</span></p>
 <div class="calc"><div>
-<div class="sl"><label for="clients"><span lang="en">Clients per month</span><span lang="ru">Клиентов в месяц</span></label><b><span lang="en" data-k="v-clients">15</span><span lang="ru" data-k="v-clients">15</span></b><input type="range" id="clients" min="5" max="30" step="1" value="15" aria-valuetext="15" style="--f:0.4000"></div>
-<div class="sl"><label for="pays"><span lang="en">One client pays</span><span lang="ru">Один клиент платит</span><small><span lang="en">website and support</span><span lang="ru">сайт и поддержка</span></small></label><b><span lang="en" data-k="v-pays">$7,500</span><span lang="ru" data-k="v-pays">$7500</span></b><input type="range" id="pays" min="4000" max="12000" step="500" value="7500" aria-valuetext="$7500" style="--f:0.4375"></div>
-<div class="sl"><label for="margin"><span lang="en">Margin</span><span lang="ru">Маржа</span><small><span lang="en">what is left after all costs</span><span lang="ru">остаётся после всех расходов</span></small></label><b><span lang="en" data-k="v-margin">28%</span><span lang="ru" data-k="v-margin">28%</span></b><input type="range" id="margin" min="10" max="40" step="1" value="28" aria-valuetext="28%" style="--f:0.6000"></div>
-<div class="sums"><p><span lang="en">One month in 2031</span><span lang="ru">Один месяц в 2031 году</span></p><ul>
-<li><span><span lang="en">Clients pay</span><span lang="ru">Клиенты платят</span></span><b><span lang="en" data-k="money">$112,500</span><span lang="ru" data-k="money">$112 500</span></b></li>
-<li><span><span lang="en">Profit</span><span lang="ru">Прибыль</span></span><b><span lang="en" data-k="profit">$31,500</span><span lang="ru" data-k="profit">$31 500</span></b></li>
-<li><span><span lang="en">Yours, 50%</span><span lang="ru">Ваши 50%</span></span><b><span lang="en" data-k="yours">$15,750</span><span lang="ru" data-k="yours">$15 750</span></b></li>
+<div class="sl"><label for="clients"><span lang="en">Clients per month</span><span lang="ru">Клиентов в месяц</span><small><span lang="en">in April</span><span lang="ru">в апреле</span></small></label><b><span lang="en" data-k="v-clients">10</span><span lang="ru" data-k="v-clients">10</span></b><input type="range" id="clients" min="2" max="20" step="1" value="10" aria-valuetext="10" style="--f:0.4444"></div>
+<div class="sl"><label for="grow"><span lang="en">Growth every month</span><span lang="ru">Рост каждый месяц</span></label><b><span lang="en" data-k="v-grow">+10%</span><span lang="ru" data-k="v-grow">+10%</span></b><input type="range" id="grow" min="0" max="20" step="1" value="10" aria-valuetext="+10%" style="--f:0.5000"></div>
+<div class="sl"><label for="pays"><span lang="en">One client pays</span><span lang="ru">Один клиент платит</span><small><span lang="en">for the website</span><span lang="ru">за сайт</span></small></label><b><span lang="en" data-k="v-pays">$4,000</span><span lang="ru" data-k="v-pays">$4000</span></b><input type="range" id="pays" min="2000" max="10000" step="500" value="4000" aria-valuetext="$4000" style="--f:0.2500"></div>
+<div class="sl"><label for="margin"><span lang="en">Margin</span><span lang="ru">Маржа</span><small><span lang="en">what is left after all costs</span><span lang="ru">остаётся после всех расходов</span></small></label><b><span lang="en" data-k="v-margin">40%</span><span lang="ru" data-k="v-margin">40%</span></b><input type="range" id="margin" min="10" max="50" step="1" value="40" aria-valuetext="40%" style="--f:0.7500"></div>
+<div class="sums"><p><span lang="en">For example, April</span><span lang="ru">Например, апрель</span></p><ul>
+<li><span><span lang="en">Clients pay</span><span lang="ru">Клиенты платят</span></span><b><span lang="en" data-k="money">$40,000</span><span lang="ru" data-k="money">$40 000</span></b></li>
+<li><span><span lang="en">Profit</span><span lang="ru">Прибыль</span></span><b><span lang="en" data-k="profit">$16,000</span><span lang="ru" data-k="profit">$16 000</span></b></li>
+<li><span><span lang="en">Yours, 50%</span><span lang="ru">Ваши 50%</span></span><b><span lang="en" data-k="yours">$8,000</span><span lang="ru" data-k="yours">$8000</span></b></li>
 </ul></div></div>
-<table><thead><tr><th scope="col"><span lang="en">Year</span><span lang="ru">Год</span></th><th scope="col"><span lang="en">Clients per month</span><span lang="ru">Клиентов в месяц</span></th><th scope="col"><span lang="en">You get</span><span lang="ru">Вы получаете</span></th></tr></thead><tbody>
-<tr><th scope="row">2027</th><td><span lang="en" data-k="c0">3</span><span lang="ru" data-k="c0">3</span></td><td><div><i data-y="y0" style="--h:0.0000"></i><b><span lang="en" data-k="y0">$0</span><span lang="ru" data-k="y0">$0</span></b></div></td></tr>
-<tr><th scope="row">2028</th><td><span lang="en" data-k="c1">7</span><span lang="ru" data-k="c1">7</span></td><td><div><i data-y="y1" style="--h:0.1217"></i><b><span lang="en" data-k="y1">$23,000</span><span lang="ru" data-k="y1">$23 000</span></b></div></td></tr>
-<tr><th scope="row">2029</th><td><span lang="en" data-k="c2">13</span><span lang="ru" data-k="c2">13</span></td><td><div><i data-y="y2" style="--h:0.4233"></i><b><span lang="en" data-k="y2">$80,000</span><span lang="ru" data-k="y2">$80 000</span></b></div></td></tr>
-<tr><th scope="row">2030</th><td><span lang="en" data-k="c3">15</span><span lang="ru" data-k="c3">15</span></td><td><div><i data-y="y3" style="--h:0.8730"></i><b><span lang="en" data-k="y3">$165,000</span><span lang="ru" data-k="y3">$165 000</span></b></div></td></tr>
-<tr><th scope="row">2031</th><td><span lang="en" data-k="c4">15</span><span lang="ru" data-k="c4">15</span></td><td><div><i data-y="y4" style="--h:1.0000"></i><b><span lang="en" data-k="y4">$189,000</span><span lang="ru" data-k="y4">$189 000</span></b></div></td></tr>
-</tbody></table></div></div></section>
+<div><table><thead><tr><th scope="col"><span lang="en">Month</span><span lang="ru">Месяц</span></th><th scope="col"><span lang="en">New clients</span><span lang="ru">Новых клиентов</span></th><th scope="col"><span lang="en">Passive income</span><span lang="ru">Пассивный доход</span></th><th scope="col"><span lang="en">You have received</span><span lang="ru">Вы уже получили</span></th></tr></thead><tbody>
+<tr><th scope="row"><span class="full"><span lang="en">April</span><span lang="ru">Апрель</span></span><span class="short"><span lang="en">Apr</span><span lang="ru">Апр</span></span></th><td><span lang="en" data-k="c0">10</span><span lang="ru" data-k="c0">10</span></td><td><span lang="en" data-k="p0">$0</span><span lang="ru" data-k="p0">$0</span></td><td><div><i data-y="y0" style="--h:0.0000"></i><b><span lang="en" data-k="y0">$0</span><span lang="ru" data-k="y0">$0</span></b></div></td></tr>
+<tr><th scope="row"><span class="full"><span lang="en">June</span><span lang="ru">Июнь</span></span><span class="short"><span lang="en">Jun</span><span lang="ru">Июн</span></span></th><td><span lang="en" data-k="c1">12</span><span lang="ru" data-k="c1">12</span></td><td><span lang="en" data-k="p1">$0</span><span lang="ru" data-k="p1">$0</span></td><td><div><i data-y="y1" style="--h:0.0000"></i><b><span lang="en" data-k="y1">$0</span><span lang="ru" data-k="y1">$0</span></b></div></td></tr>
+<tr><th scope="row"><span class="full"><span lang="en">August</span><span lang="ru">Август</span></span><span class="short"><span lang="en">Aug</span><span lang="ru">Авг</span></span></th><td><span lang="en" data-k="c2">15</span><span lang="ru" data-k="c2">15</span></td><td><span lang="en" data-k="p2">$4,100</span><span lang="ru" data-k="p2">$4100</span></td><td><div><i data-y="y2" style="--h:0.3292"></i><b><span lang="en" data-k="y2">$26,000</span><span lang="ru" data-k="y2">$26 000</span></b></div></td></tr>
+<tr><th scope="row"><span class="full"><span lang="en">October</span><span lang="ru">Октябрь</span></span><span class="short"><span lang="en">Oct</span><span lang="ru">Окт</span></span></th><td><span lang="en" data-k="c3">18</span><span lang="ru" data-k="c3">18</span></td><td><span lang="en" data-k="p3">$8,600</span><span lang="ru" data-k="p3">$8600</span></td><td><div><i data-y="y3" style="--h:0.6237"></i><b><span lang="en" data-k="y3">$50,000</span><span lang="ru" data-k="y3">$50 000</span></b></div></td></tr>
+<tr><th scope="row"><span class="full"><span lang="en">December</span><span lang="ru">Декабрь</span></span><span class="short"><span lang="en">Dec</span><span lang="ru">Дек</span></span></th><td><span lang="en" data-k="c4">21</span><span lang="ru" data-k="c4">21</span></td><td><span lang="en" data-k="p4">$13,800</span><span lang="ru" data-k="p4">$13 800</span></td><td><div><i data-y="y4" style="--h:1.0000"></i><b><span lang="en" data-k="y4">$80,000</span><span lang="ru" data-k="y4">$80 000</span></b></div></td></tr>
+</tbody></table>
+<p class="how"><span lang="en">The agency’s passive income: after the website, every second client pays $400 a month for support. Your first payout is in August, then every month.</span><span lang="ru">Пассивный доход агентства: после сайта каждый второй клиент платит $400 в месяц за поддержку. Первая выплата вам в августе, дальше каждый месяц.</span></p></div></div></div></section>
 
 <section class="band"><div class="in"><h2><span lang="en">If something goes wrong</span><span lang="ru">Если что-то пойдёт не так</span></h2>
 <ul class="risks">
 <li><h3><span lang="en">Ads don’t work</span><span lang="ru">Реклама не работает</span></h3><p><span lang="en">We bring in an influencer. That is $3,000 more.</span><span lang="ru">Зовём инфлюенсера. Это ещё $3000.</span></p></li>
-<li><h3><span lang="en">20% fewer clients</span><span lang="ru">Клиентов на 20% меньше</span></h3><p><span lang="en" data-k="less">The margin drops too: you get about $290,000.</span><span lang="ru" data-k="less">Маржа тоже упадёт: вы получите около $290 000.</span> <span lang="en">In October 2027 we are about $3,600 short.</span><span lang="ru">В октябре 2027 года не хватит около $3600.</span></p></li>
+<li><h3><span lang="en">Half the clients</span><span lang="ru">Клиентов вдвое меньше</span></h3><p><span lang="en" data-k="less">The margin drops too. You get about $22,000 in 2027 and have your $40,000 back in 2028.</span><span lang="ru" data-k="less">Маржа тоже упадёт. В 2027 году вы получите около $22 000, а свои $40 000 вернёте в 2028 году.</span></p></li>
 <li><h3><span lang="en">You want to stop</span><span lang="ru">Вы хотите остановиться</span></h3><p><span lang="en">You can, any month. You lose only what you have paid.</span><span lang="ru">Можно в любой месяц. Потеряете только то, что заплатили.</span></p></li>
 </ul></div></section>
 </main>
 <footer><p class="in"><span lang="en">Payouts are before your own income tax. Show the contract to a lawyer before you sign.</span><span lang="ru">Выплаты до вашего личного налога. Перед подписанием покажите договор юристу.</span></p></footer>
 <script>
-const ASK = 40000, SHARE = 50, SLIDERS = { clients: [5, 30, 1, 15], pays: [4000, 12000, 500, 7500], margin: [10, 40, 1, 28] };
-const GROW = [0, 1 / 3, 5 / 6, 1, 1], PAID = [0, .26, .49, .875, 1];
+const ASK = 40000, SHARE = 50, CARE = 400, HALF = .276;
+const SLIDERS = { clients: [2, 20, 1, 10], grow: [0, 20, 1, 10], pays: [2000, 10000, 500, 4000], margin: [10, 50, 1, 40] };
+const WHEN = { 4: ['August', 'августе'], 5: ['September', 'сентябре'], 6: ['October', 'октябре'], 7: ['November', 'ноябре'], 8: ['December', 'декабре'] };
 const usd = v => { const a = String(Math.round(v)), g = c => a.replace(/\B(?=(\d{3})+$)/g, c); return ['$' + g(','), '$' + (a.length > 4 ? g('\u00a0') : a)]; };
-const big = v => v < 1e5 ? Math.round(v / 1e3) * 1e3 : Math.round(v / 1e4) * 1e4;
+const near = v => Math.min(Math.round(v / 1e3) * 1e3, v < ASK ? ASK - 1000 : 1e9);   // $39,900 is not "$40,000 back"
+const big = v => v < 1e5 ? near(v) : Math.round(v / 1e4) * 1e4;
 function view(o) {
-  const text = {}, size = {}, money = o.clients * o.pays, profit = money * o.margin / 100, clients = GROW.map(g => 3 + (o.clients - 3) * g);
-  const get = clients.map((c, i) => Math.round(12 * c * o.pays * o.margin / 100 * SHARE / 100 * PAID[i] / 1e3) * 1e3), sum = get.reduce((a, b) => a + b);
-  let got = 0, back = 0; get.forEach((v, i) => { got += v; if (!back && got >= ASK) back = 2027 + i; });
-  const ask = usd(ASK), all = usd(big(sum)), less = usd(big(sum * .64));
-  text.head = [`You put in ${ask[0]} and get about ${all[0]}`, `Вы вкладываете ${ask[1]} и\u00a0получаете около ${all[1]}`];
-  text.back = back ? [`That is by 2032. Your ${ask[0]} is back in ${back}.`, `Это к\u00a02032\u00a0году. Свои ${ask[1]} вы вернёте в\u00a0${back}\u00a0году.`] : [`That is by 2032. Your ${ask[0]} is not back by then.`, `Это к\u00a02032\u00a0году. Свои ${ask[1]} вы к\u00a0этому времени не вернёте.`];
-  text.less = [`The margin drops too: you get about ${less[0]}.`, `Маржа тоже упадёт: вы получите около ${less[1]}.`];
-  text['v-clients'] = [o.clients, o.clients]; text['v-pays'] = usd(o.pays); text['v-margin'] = [`${o.margin}%`, `${o.margin}%`];
-  text.money = usd(money); text.profit = usd(profit); text.yours = usd(profit * SHARE / 100);
-  get.forEach((v, i) => { text['y' + i] = usd(v); size['y' + i] = v / Math.max(...get); text['c' + i] = [Math.round(clients[i]), Math.round(clients[i])]; });
+  const text = {}, size = {}, clients = [], care = [], half = [], got = []; let s = 0;
+  for (let i = 0; i < 9; i++) {   // 0 = April, 8 = December
+    clients[i] = Math.round(o.clients * Math.pow(1 + o.grow / 100, i));
+    s = s * .95 + (i > 2 ? clients[i - 3] / 2 : 0); care[i] = s * CARE;   // a website takes three months, then every second client pays for support; 5% stop each month
+    half[i] = (clients[i] * o.pays + care[i]) * o.margin / 100 * SHARE / 100;
+    got[i] = i < 4 ? 0 : i === 4 ? half[0] + half[1] + half[2] : got[i - 1] + half[i - 2];   // paid out two months later, when clients have paid; August pays April, May and June
+  }
+  const sum = got[8], back = got.findIndex(v => v >= ASK), ask = usd(ASK), all = usd(big(sum)), more = big(sum) - ASK, low = big(sum * HALF), less = usd(low);
+  text.head = [`You put in ${ask[0]} and take out about ${all[0]} in 2027`, `Вы вкладываете ${ask[1]} и\u00a0в\u00a02027\u00a0году забираете около ${all[1]}`];
+  text.back = back < 0 ? [`By the end of 2027 you have about ${all[0]} of your ${ask[0]} back.`, `К\u00a0концу 2027\u00a0года вы вернёте около ${all[1]} из\u00a0своих ${ask[1]}.`]
+    : more < 1000 ? [`Your ${ask[0]} is back in ${WHEN[back][0]}.`, `Свои ${ask[1]} вы вернёте в\u00a0${WHEN[back][1]}.`]
+    : [`Your ${ask[0]} is back in ${WHEN[back][0]}, and you earn about ${usd(more)[0]} more.`, `Свои ${ask[1]} вы вернёте в\u00a0${WHEN[back][1]} и\u00a0ещё около ${usd(more)[1]} заработаете.`];
+  text.less = low >= 12000 && low < ASK ? [`The margin drops too. You get about ${less[0]} in 2027 and have your ${ask[0]} back in 2028.`, `Маржа тоже упадёт. В\u00a02027\u00a0году вы получите около ${less[1]}, а\u00a0свои ${ask[1]} вернёте в\u00a02028\u00a0году.`]
+    : [`The margin drops too. You get about ${less[0]} in 2027.`, `Маржа тоже упадёт. В\u00a02027\u00a0году вы получите около ${less[1]}.`];
+  text['v-clients'] = [o.clients, o.clients]; text['v-grow'] = [`+${o.grow}%`, `+${o.grow}%`]; text['v-pays'] = usd(o.pays); text['v-margin'] = [`${o.margin}%`, `${o.margin}%`];
+  text.money = usd(o.clients * o.pays); text.profit = usd(o.clients * o.pays * o.margin / 100); text.yours = usd(half[0]);
+  for (let j = 0; j < 5; j++) { const i = 2 * j; text['c' + j] = [clients[i], clients[i]]; text['p' + j] = usd(Math.round(care[i] / 100) * 100); text['y' + j] = usd(near(got[i])); size['y' + j] = got[i] / (sum || 1); }
   for (const k in SLIDERS) size[k] = (o[k] - SLIDERS[k][0]) / (SLIDERS[k][1] - SLIDERS[k][0]);
-  return { text, size };
+  return { text, size, got };
 }
 const PLAN = Object.fromEntries(Object.entries(SLIDERS).map(([k, v]) => [k, v[3]]));
 
