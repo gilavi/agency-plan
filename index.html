@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
 <title>План агентства для инвестора</title>
-<meta name="claude:search" content="Short one-page investor plan for a small web agency in Russia: six monthly payments on a timeline, what one month costs, what the investor gets back by year, and what happens if something goes wrong. Plain words, black, white and green. Opens in Russian, switches to English.">
+<meta name="claude:search" content="Short one-page investor plan for a small web agency in Russia: a month-by-month timeline of what the investor pays and for what (pay, ads, marketing agency, sales person, reserve), how the agency grows, what the investor gets back by year, and what happens if something goes wrong. Plain words, black, white and green. Opens in Russian, switches to English.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400..700&display=swap">
-<style>:root{color-scheme:light;--bg:#fff;--ink:#11181a;--mut:#56626a;--line:#d9dfe2;--soft:#eef1f2;--you:#11181a;--yt:#fff;--green:#0b7a57;--band:#0a5a43}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0f1514;--ink:#eef3f1;--mut:#a7b3ae;--line:#2e3a36;--soft:#1d2725;--you:#e6ecea;--yt:#0f1514;--green:#1b8a66;--band:#0a4636}}
-:root[data-theme=dark]{color-scheme:dark;--bg:#0f1514;--ink:#eef3f1;--mut:#a7b3ae;--line:#2e3a36;--soft:#1d2725;--you:#e6ecea;--yt:#0f1514;--green:#1b8a66;--band:#0a4636}
+<style>:root{color-scheme:light;--bg:#fff;--ink:#11181a;--mut:#56626a;--line:#d9dfe2;--soft:#eef1f2;--you:#11181a;--yt:#fff;--green:#0b7a57;--gt:#0b7a57;--band:#0a5a43}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0f1514;--ink:#eef3f1;--mut:#a7b3ae;--line:#2e3a36;--soft:#1d2725;--you:#e6ecea;--yt:#0f1514;--green:#1b8a66;--gt:#5fd0a5;--band:#0a4636}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0f1514;--ink:#eef3f1;--mut:#a7b3ae;--line:#2e3a36;--soft:#1d2725;--you:#e6ecea;--yt:#0f1514;--green:#1b8a66;--gt:#5fd0a5;--band:#0a4636}
 
 :root[data-lang=en] [lang=ru],:root[data-lang=ru] [lang=en]{display:none}
 *{box-sizing:border-box;min-width:0}
@@ -27,72 +27,86 @@ h2{font-size:clamp(27px,3.2vw,38px);line-height:1.12;letter-spacing:-.02em;text-
 h3{font-size:19px;line-height:1.25}
 .lead{font-size:clamp(19px,1.9vw,23px);line-height:1.42;max-width:36em;margin-top:16px;text-wrap:pretty}
 
-/* when you pay */
-.head{padding-top:18px}
-.run{display:grid;grid-template-columns:repeat(6,minmax(0,1fr)) minmax(0,1.2fr);gap:0 5px;margin-top:clamp(28px,3.6vw,46px)}
-.run b{display:flex;align-items:center;height:76px;padding:0 14px;background:var(--you);color:var(--yt);font-size:22px;letter-spacing:-.01em;white-space:nowrap}
-.run li:first-child b{border-radius:12px 0 0 12px}.run .after b{background:var(--green);color:#fff;border-radius:0 12px 12px 0}
-.run div{padding:13px 10px 0 2px}.run p{font-size:17px;line-height:1.35;margin-top:3px}
-
-/* one month */
+/* the timeline: what you pay each month, and for what */
+.head{padding-top:18px}.plan{margin-top:clamp(26px,3.4vw,44px)}
+.row{display:grid;grid-template-columns:280px minmax(0,1fr);gap:6px 28px;align-items:center}
+.lab small,.grow small{display:block;font-size:16px;line-height:1.3;color:var(--mut)}
+.pays,.months{display:grid;grid-template-columns:repeat(7,minmax(0,1fr))}
+.pays{align-items:end}.pays li{padding-right:4px;text-align:center}.pays b{display:block;font-size:20px;white-space:nowrap;margin-bottom:5px}
+.pays i{display:block;height:calc(var(--h)*130px);background:var(--you);border-radius:4px 4px 0 0}.pays .own i{height:4px;background:var(--green)}.pays .own b{color:var(--gt)}
+.months{border-top:2px solid var(--ink);padding-top:7px;text-align:center;font-size:17px}.months li{padding-right:4px;white-space:nowrap}.short{display:none}
+.sum{align-items:stretch}.sum .lab{display:flex;flex-direction:column;justify-content:space-between;gap:16px;padding-bottom:4px}.sum .lab h3{font-size:22px}
+.lines{margin-top:16px}.lines .row{padding:7px 0}
+.track{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));align-self:stretch;align-items:center;background:linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/calc(100%/7) 100%}
+.track span[style]{display:flex;align-items:center;min-height:44px;margin-right:4px;padding:0 13px;border-radius:5px;font-weight:600;font-size:18px;white-space:nowrap}
+.you{background:var(--you);color:var(--yt)}.maybe{position:relative;border:2px dashed var(--ink);background:var(--bg);justify-content:center;padding:0!important}
+.track>i{grid-column:13/15;height:44px;margin-right:4px;background:var(--green);border-radius:5px}
+.key2{display:flex;flex-wrap:wrap;gap:2px 20px;font-size:17px}.key2 i{display:inline-block;width:16px;height:16px;border-radius:4px;background:var(--you);margin-right:8px;vertical-align:-2px}.key2 .own i{background:var(--green)}
 .month{border-top:1px solid var(--line)}.two{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:28px clamp(30px,6vw,88px);align-items:start}
 .two>div>p{margin-top:12px;text-wrap:pretty}
-.costs{display:grid;gap:17px}.costs li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:7px 16px;align-items:baseline;line-height:1.25}
-.costs b{font-size:20px}.costs small{display:block;font-size:16px;color:var(--mut)}.costs i{grid-column:1/-1;height:10px;background:var(--you);border-radius:2px}
+
+/* growth */
+.sub{margin-top:10px}.grow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px clamp(26px,4.6vw,64px);margin-top:28px}
+.grow>li>p{margin-top:14px;text-wrap:pretty}
+.mini{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;align-items:end;margin-top:14px}
+.mini li{text-align:center;font-size:16px;line-height:1.3}
+.mini b{display:block;font-size:17px;white-space:nowrap}.mini i{display:block;height:calc(var(--h)*130px);background:var(--green);border-radius:3px 3px 0 0;margin:4px 0 6px}
 
 /* what you get */
 .get{background:var(--band);color:#fff}
-.cols{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(7px,1.6vw,20px);height:300px}
-.cols li{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;text-align:center;line-height:1.3}
-.cols b{font-size:clamp(15px,1.7vw,20px);white-space:nowrap;margin-bottom:6px}.cols i{width:100%;background:#8adcb9;border-radius:4px 4px 0 0;margin-bottom:8px;flex:0 1 auto}.cols .put i{background:#fff}
+.cols{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(7px,1.6vw,20px);align-items:end}
+.cols li{text-align:center;line-height:1.3}
+.cols b{font-size:clamp(15px,1.7vw,20px);display:block;white-space:nowrap;margin-bottom:6px}.cols i{display:block;height:calc(var(--h)*230px);background:#8adcb9;border-radius:4px 4px 0 0;margin-bottom:8px}.cols .put i{background:#fff}
 .key{display:grid;grid-template-columns:1fr 4fr;gap:clamp(7px,1.6vw,20px);text-align:center;font-size:17px;line-height:1.25;margin-top:4px}.key{white-space:nowrap}.key p{border-top:2px solid #ffffff80;padding-top:7px}
 
 /* if something goes wrong */
 .risks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px clamp(22px,3.6vw,48px);margin-top:26px}
 .risks li{border-top:2px solid var(--ink);padding-top:13px}.risks p{margin-top:5px;text-wrap:pretty}
 footer{color:var(--mut);font-size:16px;padding:0 max(5vw,18px) 42px}
+@media(max-width:1120px){.full{display:none}.short{display:inline}.mini b{font-size:15px}.grow{column-gap:30px}}
 @media(max-width:900px){.two{grid-template-columns:minmax(0,1fr)}
- .run{grid-template-columns:minmax(0,1fr);gap:4px}.run li{display:grid;grid-template-columns:112px minmax(0,1fr);gap:16px}.run b{height:auto;min-height:74px;font-size:21px}
- .run li:first-child b{border-radius:12px 12px 0 0}.run .after b{border-radius:0 0 12px 12px}.run div{padding:8px 0;align-self:center}}
-@media(max-width:700px){.risks{grid-template-columns:minmax(0,1fr)}.cols{height:250px}.key{font-size:16px}}
+ .row{grid-template-columns:minmax(0,1fr)}.lines .row{padding:9px 0}.pays i{height:calc(var(--h)*110px)}.grow{grid-template-columns:minmax(0,1fr)}.mini{max-width:560px}
+ .track span[style],.track>i{min-height:40px;height:40px}}
+@media(max-width:760px){.risks{grid-template-columns:minmax(0,1fr)}.mini i{height:calc(var(--h)*100px)}.cols i{height:calc(var(--h)*180px)}.key{font-size:16px}
+ .pays b{font-size:clamp(12px,3.4vw,20px);margin-inline:-4px}.months{font-size:16px}.track span[style]{font-size:17px;padding:0 10px}.maybe b{position:absolute;right:calc(100% + 5px);background:var(--bg);padding:4px 5px}}
 </style>
 </head>
 <body>
 <header class="band head"><div class="in">
 <div class="top"><p><span lang="en">Plan for the investor</span><span lang="ru">План для инвестора</span></p><div class="sw" role="group" aria-label="Язык / Language"><button type="button" id="lang-ru" aria-pressed="true">Русский</button><button type="button" id="lang-en" aria-pressed="false">English</button></div></div>
-<h1><span lang="en">You pay $10,000 a month for six months</span><span lang="ru">Вы платите $10 000 в месяц, шесть месяцев</span></h1>
-<p class="lead"><span lang="en">That is $60,000 in all, from February to July 2027. The two of us use it to start a web agency. You own 30% of it.</span><span lang="ru">Всего $60 000, с февраля по июль 2027 года. На эти деньги мы вдвоём открываем веб-агентство. Ваша доля 30%.</span></p>
-<ol class="run">
-<li><b><span lang="en">$10,000</span><span lang="ru">$10 000</span></b><div><h3><span lang="en">February</span><span lang="ru">Февраль</span></h3><p><span lang="en">Plan the ads with the agency, open the company</span><span lang="ru">Готовим план рекламы с агентством, открываем фирму</span></p></div></li>
-<li><b><span lang="en">$10,000</span><span lang="ru">$10 000</span></b><div><h3><span lang="en">March</span><span lang="ru">Март</span></h3><p><span lang="en">Build our website, hire a sales person</span><span lang="ru">Делаем свой сайт, нанимаем менеджера по продажам</span></p></div></li>
-<li><b><span lang="en">$10,000</span><span lang="ru">$10 000</span></b><div><h3><span lang="en">April</span><span lang="ru">Апрель</span></h3><p><span lang="en">Turn on the ads</span><span lang="ru">Включаем рекламу</span></p></div></li>
-<li><b><span lang="en">$10,000</span><span lang="ru">$10 000</span></b><div><h3><span lang="en">May</span><span lang="ru">Май</span></h3><p><span lang="en">Call and meet clients</span><span lang="ru">Звоним клиентам и встречаемся</span></p></div></li>
-<li><b><span lang="en">$10,000</span><span lang="ru">$10 000</span></b><div><h3><span lang="en">June</span><span lang="ru">Июнь</span></h3><p><span lang="en">First clients pay</span><span lang="ru">Первые клиенты платят</span></p></div></li>
-<li><b><span lang="en">$10,000</span><span lang="ru">$10 000</span></b><div><h3><span lang="en">July</span><span lang="ru">Июль</span></h3><p><span lang="en">Take on more clients</span><span lang="ru">Берём больше клиентов</span></p></div></li>
-<li class="after"><b>$0</b><div><h3><span lang="en">From August</span><span lang="ru">С августа</span></h3><p><span lang="en">The agency lives on its own money</span><span lang="ru">Агентство живёт на свои деньги</span></p></div></li></ol></div></header>
+<h1><span lang="en">We need $41,500 for six months</span><span lang="ru">Нам нужно $41 500 на шесть месяцев</span></h1>
+<p class="lead"><span lang="en">Each month you pay only for what is already running. In February and March we build our website and get ready: $3,000 a month. On April 1 we turn on the ads. From August the agency lives on its own money. You own 30% of it.</span><span lang="ru">Вы платите каждый месяц только за то, что уже работает. В феврале и марте делаем сайт и готовимся: $3000 в месяц. 1 апреля включаем рекламу. С августа агентство живёт на свои деньги. Ваша доля 30%.</span></p>
+<div class="plan">
+<div class="row sum"><div class="lab"><p class="key2"><span><i></i><span lang="en">you pay</span><span lang="ru">платите вы</span></span><span class="own"><i></i><span lang="en">the agency pays</span><span lang="ru">платит агентство</span></span></p><div><h3><span lang="en">You pay</span><span lang="ru">Вы платите</span></h3><small><span lang="en">$41,500 in all</span><span lang="ru">всего $41 500</span></small></div></div><ol class="pays"><li><b><span lang="en">$3,000</span><span lang="ru">$3000</span></b><i style="--h:0.300"></i></li><li><b><span lang="en">$3,000</span><span lang="ru">$3000</span></b><i style="--h:0.300"></i></li><li><b><span lang="en">$10,000</span><span lang="ru">$10 000</span></b><i style="--h:1.000"></i></li><li><b><span lang="en">$8,500</span><span lang="ru">$8500</span></b><i style="--h:0.850"></i></li><li><b><span lang="en">$8,500</span><span lang="ru">$8500</span></b><i style="--h:0.850"></i></li><li><b><span lang="en">$8,500</span><span lang="ru">$8500</span></b><i style="--h:0.850"></i></li><li class="own"><b>$0</b><i style="--h:0"></i></li></ol></div>
+<div class="row"><div></div><ol class="months"><li><span class="full"><span lang="en">February</span><span lang="ru">Февраль</span></span><span class="short"><span lang="en">Feb</span><span lang="ru">Фев</span></span></li><li><span class="full"><span lang="en">March</span><span lang="ru">Март</span></span><span class="short"><span lang="en">Mar</span><span lang="ru">Мар</span></span></li><li><span class="full"><span lang="en">April</span><span lang="ru">Апрель</span></span><span class="short"><span lang="en">Apr</span><span lang="ru">Апр</span></span></li><li><span class="full"><span lang="en">May</span><span lang="ru">Май</span></span><span class="short"><span lang="en">May</span><span lang="ru">Май</span></span></li><li><span class="full"><span lang="en">June</span><span lang="ru">Июнь</span></span><span class="short"><span lang="en">Jun</span><span lang="ru">Июн</span></span></li><li><span class="full"><span lang="en">July</span><span lang="ru">Июль</span></span><span class="short"><span lang="en">Jul</span><span lang="ru">Июл</span></span></li><li><span class="full"><span lang="en">From August</span><span lang="ru">С августа</span></span><span class="short"><span lang="en">Aug</span><span lang="ru">Авг</span></span></li></ol></div>
+<ul class="lines">
+<li class="row"><div class="lab"><h3><span lang="en">Our pay</span><span lang="ru">Наша зарплата</span></h3><small><span lang="en">$1,000 each</span><span lang="ru">по $1000 каждому</span></small></div><div class="track"><span class="you" style="grid-column:1/13"><span lang="en">$2,000 a month</span><span lang="ru">$2000 в месяц</span></span><i></i></div></li>
+<li class="row"><div class="lab"><h3><span lang="en">Reserve</span><span lang="ru">Запас</span></h3><small><span lang="en">for small costs and slow months</span><span lang="ru">на мелкие расходы и слабые месяцы</span></small></div><div class="track"><span class="you" style="grid-column:1/13"><span lang="en">$1,000 a month</span><span lang="ru">$1000 в месяц</span></span></div></li>
+<li class="row"><div class="lab"><h3><span lang="en">Ads</span><span lang="ru">Реклама</span></h3><small><span lang="en">from April 1</span><span lang="ru">с 1 апреля</span></small></div><div class="track"><span class="you" style="grid-column:5/13"><span lang="en">$2,500 a month</span><span lang="ru">$2500 в месяц</span></span><i></i></div></li>
+<li class="row"><div class="lab"><h3><span lang="en">Marketing agency</span><span lang="ru">Маркетинговое агентство</span></h3><small><span lang="en">together with the ads, plus $2,000 upfront in April</span><span lang="ru">вместе с рекламой, в апреле ещё $2000 аванса</span></small></div><div class="track"><span class="you" style="grid-column:5/13"><span lang="en">$2,000 a month</span><span lang="ru">$2000 в месяц</span></span><i></i></div></li>
+<li class="row"><div class="lab"><h3><span lang="en">Sales person</span><span lang="ru">Менеджер по продажам</span></h3><small><span lang="en">from April 15, when leads come in, plus 5% of sales</span><span lang="ru">с 15 апреля, когда пойдут заявки, плюс 5% с продаж</span></small></div><div class="track"><span class="you" style="grid-column:6/13"><span lang="en">$1,000 a month</span><span lang="ru">$1000 в месяц</span></span><i></i></div></li>
+<li class="row"><div class="lab"><h3><span lang="en">Influencer</span><span lang="ru">Инфлюенсер</span></h3><small><span lang="en">only if the ads don’t work</span><span lang="ru">только если реклама не работает</span></small></div><div class="track"><span class="maybe" style="grid-column:11/13"><b><span lang="en">$3,000</span><span lang="ru">$3000</span></b></span></div></li>
+</ul>
+</div></div></header>
 <main>
-<section class="band month"><div class="in two"><div><h2><span lang="en">Where $10,000 a month goes</span><span lang="ru">На что идут $10 000 в месяц</span></h2>
-<p><span lang="en">This is a usual month, from April.</span><span lang="ru">Это обычный месяц, начиная с апреля.</span></p>
-<p><span lang="en">In February and March there are no ads yet. That money pays for the launch: the company, the website, a laptop and the agency’s first fee. We also set aside $3,000 for an influencer.</span><span lang="ru">В феврале и марте рекламы ещё нет. Эти деньги идут на запуск: фирма, сайт, ноутбук и первый взнос агентству. Ещё $3000 откладываем на инфлюенсера.</span></p></div>
-<ul class="costs">
-<li><span><span lang="en">Ads</span><span lang="ru">Реклама</span></span><b><span lang="en">$2,500</span><span lang="ru">$2500</span></b><i style="width:100%"></i></li>
-<li><span><span lang="en">Marketing agency</span><span lang="ru">Маркетинговое агентство</span></span><b><span lang="en">$2,000</span><span lang="ru">$2000</span></b><i style="width:80%"></i></li>
-<li><span><span lang="en">Our pay</span><span lang="ru">Наша зарплата</span><small><span lang="en">$1,000 each</span><span lang="ru">по $1000 каждому</span></small></span><b><span lang="en">$2,000</span><span lang="ru">$2000</span></b><i style="width:80%"></i></li>
-<li><span><span lang="en">Taxes, accountant, small costs</span><span lang="ru">Налоги, бухгалтер, мелкие расходы</span></span><b><span lang="en">$1,500</span><span lang="ru">$1500</span></b><i style="width:60%"></i></li>
-<li><span><span lang="en">Sales person</span><span lang="ru">Менеджер по продажам</span><small><span lang="en">+ 5% of sales</span><span lang="ru">+ 5% с продаж</span></small></span><b><span lang="en">$1,000</span><span lang="ru">$1000</span></b><i style="width:40%"></i></li>
-<li><span><span lang="en">Reserve</span><span lang="ru">Запас</span><small><span lang="en">for autumn, while clients are few</span><span lang="ru">на осень, пока клиентов мало</span></small></span><b><span lang="en">$1,000</span><span lang="ru">$1000</span></b><i style="width:40%"></i></li>
+<section class="band month"><div class="in"><h2><span lang="en">How the agency grows</span><span lang="ru">Как агентство растёт</span></h2>
+<p class="sub"><span lang="en">Growth is paid from the agency’s own profit, not from your money.</span><span lang="ru">Рост оплачиваем из прибыли агентства, не из ваших денег.</span></p>
+<ul class="grow">
+<li><h3><span lang="en">More orders</span><span lang="ru">Больше заказов</span></h3><small><span lang="en">a month</span><span lang="ru">в месяц</span></small><ol class="mini"><li><b><span lang="en">7</span><span lang="ru">7</span></b><i style="--h:0.636"></i>2028</li><li><b><span lang="en">9</span><span lang="ru">9</span></b><i style="--h:0.818"></i>2029</li><li><b><span lang="en">10</span><span lang="ru">10</span></b><i style="--h:0.909"></i>2030</li><li><b><span lang="en">11</span><span lang="ru">11</span></b><i style="--h:1.000"></i>2031</li></ol><p><span lang="en">In the first year it is 2 or 3. Then part of the profit goes into ads, and partners bring clients for a fee.</span><span lang="ru">В первый год их 2 или 3. Потом часть прибыли идёт в рекламу, а партнёры приводят клиентов за процент.</span></p></li>
+<li><h3><span lang="en">Clients who pay every month</span><span lang="ru">Клиенты платят каждый месяц</span></h3><small><span lang="en">clients on support</span><span lang="ru">клиентов на поддержке</span></small><ol class="mini"><li><b><span lang="en">24</span><span lang="ru">24</span></b><i style="--h:0.387"></i>2028</li><li><b><span lang="en">40</span><span lang="ru">40</span></b><i style="--h:0.645"></i>2029</li><li><b><span lang="en">52</span><span lang="ru">52</span></b><i style="--h:0.839"></i>2030</li><li><b><span lang="en">62</span><span lang="ru">62</span></b><i style="--h:1.000"></i>2031</li></ol><p><span lang="en">After the website is ready, the client stays with us and pays about $400 a month for support.</span><span lang="ru">Когда сайт готов, клиент остаётся с нами и платит за поддержку около $400 в месяц.</span></p></li>
+<li><h3><span lang="en">More profit</span><span lang="ru">Больше прибыли</span></h3><small><span lang="en">a month</span><span lang="ru">в месяц</span></small><ol class="mini"><li><b><span lang="en">$6,000</span><span lang="ru">$6000</span></b><i style="--h:0.261"></i>2028</li><li><b><span lang="en">$13,000</span><span lang="ru">$13 000</span></b><i style="--h:0.565"></i>2029</li><li><b><span lang="en">$18,000</span><span lang="ru">$18 000</span></b><i style="--h:0.783"></i>2030</li><li><b><span lang="en">$23,000</span><span lang="ru">$23 000</span></b><i style="--h:1.000"></i>2031</li></ol><p><span lang="en">We build websites from our own ready-made blocks. Each new one costs us less.</span><span lang="ru">Собираем сайты из своих готовых блоков. Каждый новый обходится нам дешевле.</span></p></li>
 </ul></div></section>
 
-<section class="band get"><div class="in two"><div><h2><span lang="en">You put in $60,000 and get about $114,000</span><span lang="ru">Вы вкладываете $60 000 и получаете около $114 000</span></h2>
+<section class="band get"><div class="in two"><div><h2><span lang="en">You put in $41,500 and get about $200,000</span><span lang="ru">Вы вкладываете $41 500 и получаете около $200 000</span></h2>
 <p><span lang="en">Every time we share the profit, 30% is yours.</span><span lang="ru">Каждый раз, когда мы делим прибыль, 30% ваши.</span></p>
-<p><span lang="en">The first payout is in July 2028. You have your $60,000 back by July 2030.</span><span lang="ru">Первая выплата в июле 2028 года. Ваши $60 000 вернутся к июлю 2030 года.</span></p>
+<p><span lang="en">The first payout is in July 2028. You have your $41,500 back by October 2029.</span><span lang="ru">Первая выплата в июле 2028 года. Ваши $41 500 вернутся к октябрю 2029 года.</span></p>
 <p><span lang="en">This is a forecast, not a promise.</span><span lang="ru">Это прогноз, а не обещание.</span></p></div>
-<div><ol class="cols"><li class="put"><b><span lang="en">$60,000</span><span lang="ru">$60 000</span></b><i style="height:100.0%"></i>2027</li><li><b><span lang="en">$18,000</span><span lang="ru">$18 000</span></b><i style="height:30.0%"></i>2028</li><li><b><span lang="en">$28,000</span><span lang="ru">$28 000</span></b><i style="height:46.7%"></i>2029</li><li><b><span lang="en">$32,000</span><span lang="ru">$32 000</span></b><i style="height:53.3%"></i>2030</li><li><b><span lang="en">$36,000</span><span lang="ru">$36 000</span></b><i style="height:60.0%"></i>2031</li></ol><div class="key"><p><span lang="en">you give</span><span lang="ru">вы даёте</span></p><p><span lang="en">you get</span><span lang="ru">вы получаете</span></p></div></div></div></section>
+<div><ol class="cols"><li class="put"><b><span lang="en">$41,500</span><span lang="ru">$41 500</span></b><i style="--h:0.512"></i>2027</li><li><b><span lang="en">$14,000</span><span lang="ru">$14 000</span></b><i style="--h:0.173"></i>2028</li><li><b><span lang="en">$44,000</span><span lang="ru">$44 000</span></b><i style="--h:0.543"></i>2029</li><li><b><span lang="en">$63,000</span><span lang="ru">$63 000</span></b><i style="--h:0.778"></i>2030</li><li><b><span lang="en">$81,000</span><span lang="ru">$81 000</span></b><i style="--h:1.000"></i>2031</li></ol><div class="key"><p><span lang="en">you give</span><span lang="ru">вы даёте</span></p><p><span lang="en">you get</span><span lang="ru">вы получаете</span></p></div></div></div></section>
 
 <section class="band"><div class="in"><h2><span lang="en">If something goes wrong</span><span lang="ru">Если что-то пойдёт не так</span></h2>
 <ul class="risks">
-<li><h3><span lang="en">Ads don’t work</span><span lang="ru">Реклама не работает</span></h3><p><span lang="en">In July we bring in an influencer. The $3,000 is already set aside.</span><span lang="ru">В июле зовём инфлюенсера. $3000 на это уже отложены.</span></p></li>
-<li><h3><span lang="en">Fewer clients come</span><span lang="ru">Клиентов меньше</span></h3><p><span lang="en">If it’s 20% fewer, you get about $87,000, not $114,000.</span><span lang="ru">Если на 20% меньше, вы получите около $87 000, а не $114 000.</span></p></li>
+<li><h3><span lang="en">Ads don’t work</span><span lang="ru">Реклама не работает</span></h3><p><span lang="en">In July we bring in an influencer. That is $3,000 more.</span><span lang="ru">В июле зовём инфлюенсера. Это ещё $3000.</span></p></li>
+<li><h3><span lang="en">Fewer clients come</span><span lang="ru">Клиентов меньше</span></h3><p><span lang="en">20% fewer: we are about $3,000 short in autumn, and you get about $140,000.</span><span lang="ru">На 20% меньше: осенью не хватит около $3000, а вы получите около $140 000.</span></p></li>
 <li><h3><span lang="en">You want to stop</span><span lang="ru">Вы хотите остановиться</span></h3><p><span lang="en">You can, any month. You lose only what you have already paid.</span><span lang="ru">Можно в любой месяц. Потеряете только то, что уже заплатили.</span></p></li>
 </ul></div></section>
 </main>
